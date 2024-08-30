@@ -1,3 +1,6 @@
+# Ramnit
+
+```
 ┌──(kali㉿kali)-[~/Downloads]
 └─$ vol -f memory.dmp windows.info
 Volatility 3 Framework 2.4.0
@@ -1591,9 +1594,10 @@ N/A     -       1828    MemCompression  -       2024-02-01 19:48:24.000000
                                                                                                                                                                                                                                            
 ┌──(kali㉿kali)-[~/Downloads]
 └─$ 
+```
 
-
-https://ipinfo.io/58.64.204.181/json
+ - https://ipinfo.io/58.64.204.181/json
+```json
     {
       "ip": "58.64.204.181",
       "city": "Hong Kong",
@@ -1604,20 +1608,29 @@ https://ipinfo.io/58.64.204.181/json
       "timezone": "Asia/Hong_Kong",
       "readme": "https://ipinfo.io/missingauth"
     }
+```
 
-https://www.virustotal.com/gui/file/1ac890f5fa78c857de42a112983357b0892537b73223d7ec1e1f43f8fc6b7496/detection
-    - 67/72
-https://www.virustotal.com/gui/file/1ac890f5fa78c857de42a112983357b0892537b73223d7ec1e1f43f8fc6b7496/details
-    - History
-        Creation Time
-        2019-12-01 08:36:04 UTC 
-        First Submission
-        2024-02-03 00:02:57 UTC 
-        Last Submission
-        2024-08-25 16:41:51 UTC 
-        Last Analysis
-        2024-04-05 18:37:02 UTC
-https://www.virustotal.com/gui/file/1ac890f5fa78c857de42a112983357b0892537b73223d7ec1e1f43f8fc6b7496/relations
-    - Contacted Domains (2)
-        ddos.dnsnb8.net 10 / 94 2020-08-13  Dynadot Inc
-        dnsnb8.net       6 / 94 2020-08-13  Dynadot Inc
+ - https://www.virustotal.com/gui/file/1ac890f5fa78c857de42a112983357b0892537b73223d7ec1e1f43f8fc6b7496/detection
+     - 67/72
+ - https://www.virustotal.com/gui/file/1ac890f5fa78c857de42a112983357b0892537b73223d7ec1e1f43f8fc6b7496/details
+     - History
+         - Creation Time
+         - 2019-12-01 08:36:04 UTC 
+         - First Submission
+         - 2024-02-03 00:02:57 UTC 
+         - Last Submission
+         - 2024-08-25 16:41:51 UTC 
+         - Last Analysis
+         - 2024-04-05 18:37:02 UTC
+ - https://www.virustotal.com/gui/file/1ac890f5fa78c857de42a112983357b0892537b73223d7ec1e1f43f8fc6b7496/relations
+     - Contacted Domains (2)
+         - ddos.dnsnb8.net 10 / 94 2020-08-13  Dynadot Inc
+         - dnsnb8.net       6 / 94 2020-08-13  Dynadot Inc
+
+1. We need to identify the process responsible for this suspicious behavior. What is the name of the suspicious process ? ChromeSetup.exe
+2. To eradicate the malware, what is the exact file path of the process executable ? C:\Users\alex\Downloads\ChromeSetup.exe
+3. Identifying network connections is crucial for understanding the malware's communication strategy. What is the IP address it attempted to connect to ? 58.64.204.181
+4. To pinpoint the geographical origin of the attack, which city is associated with the IP address the malware communicated with ? Hong Kong
+5. Hashes provide a unique identifier for files, aiding in detecting similar threats across machines. What is the SHA1 hash of the malware's executable ? 280c9d36039f9432433893dee6126d72b9112ad2
+6. Understanding the malware's development timeline can offer insights into its deployment. What is the compilation UTC timestamp of the malware ? 2019-12-01 08:36:04
+7. Identifying domains involved with this malware helps in blocking future malicious communications and identifying current possible communications with that domain in our network. Can you provide the domain related to the malware ? dnsnb8.net

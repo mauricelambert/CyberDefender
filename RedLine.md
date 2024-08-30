@@ -1,3 +1,6 @@
+# RedLine
+
+```
 ┌──(kali㉿kali)-[~/Downloads]
 └─$ vol -f MemoryDump.mem windows.info
 Volatility 3 Framework 2.4.0
@@ -6009,10 +6012,20 @@ http://77.91.124.20/store/games/index.php
                                                                                                                                                                                                                                             
 ┌──(kali㉿kali)-[~/Downloads]
 └─$ 
+```
 
-https://www.virustotal.com/gui/file/8d5d5bbdccb82a10ac28e2779ba0821f12da3e1f08f03ec467ce213a6fccf38c
-    - 32 / 75
-    - Popular threat label: trojan.mars/stealer
-https://www.virustotal.com/gui/ip-address/77.91.124.20/detection
-    - 13 / 94
-    - Activity related to REDLINE - according to source Cluster25 - 1 year ago - This IPV4 is used by REDLINE
+ - https://www.virustotal.com/gui/file/8d5d5bbdccb82a10ac28e2779ba0821f12da3e1f08f03ec467ce213a6fccf38c
+     - 32 / 75
+     - Popular threat label: trojan.mars/stealer
+ - https://www.virustotal.com/gui/ip-address/77.91.124.20/detection
+     - 13 / 94
+     - Activity related to REDLINE - according to source Cluster25 - 1 year ago - This IPV4 is used by REDLINE
+
+1. What is the name of the suspicious process ? oneetx.exe
+2. What is the child process name of the suspicious process ? rundll32.exe
+3. What is the memory protection applied to the suspicious process memory region ? PAGE_EXECUTE_READWRITE
+4. What is the name of the process responsible for the VPN connection ? outline.exe
+5. What is the attacker's IP address ? 77.91.124.20
+6. Based on the previous artifacts. What is the name of the malware family ? RedLine Stealer
+7. What is the full URL of the PHP file that the attacker visited ? http://77.91.124.20/store/games/index.php
+8. What is the full path of the malicious executable ? C:\Users\Tammam\AppData\Local\Temp\c3912af058\oneetx.exe

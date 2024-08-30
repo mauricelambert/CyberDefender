@@ -1,3 +1,6 @@
+# Reveal
+
+```
 ┌──(kali㉿kali)-[~/Downloads]
 └─$ vol -f 192-Reveal.dmp windows.info                                                                         
 Volatility 3 Framework 2.4.0
@@ -2251,16 +2254,23 @@ N/A     -       1452    MemCompression  -       2024-07-04 10:44:51.000000
                                                                                                                                                                                                                                             
 ┌──(kali㉿kali)-[~/Downloads]
 └─$ 
+```
 
-Google Dorks: 
-    - https://www.joesandbox.com/analysis/1473353/0/html
-    - https://any.run/report/14450e1c419ed93e489060572c6b147e00905fbdebbf8d1d156896f7c04e0f93/640507de-ded6-4733-9b09-51adee7e6b94
-    - https://www.filescan.io/uploads/6694c725f4acda707fe316e2/reports/7d218de9-9a1f-46cb-904d-e45796adcd9c/overview
-    - https://www.abuseipdb.com/check/45.9.74.32
-        - 2024-07-14 23:55:00
-        - WebDAV Malware: \\45.9.74.32@8888\davwwwroot\1567.dll,entry
-    - https://www.virustotal.com/gui/ip-address/45.9.74.32
-        - 20/94
-        - Activity related to STRELASTEALER - according to source Cluster25 - This IPV4 is used by STRELASTEALER. StrelaStealer is actively stealing email account credentials from Outlook and Thunderbird, usually delivered in ISO.Upon execution, StrelaStealer searches the '%APPDATA%\Thunderbird\Profiles\' directory for 'logins.json' (account and password) and 'key4.db' (password database) and exfiltrates their contents to the C2 server.
+ - Google Dorks: 
+     - https://www.joesandbox.com/analysis/1473353/0/html
+     - https://any.run/report/14450e1c419ed93e489060572c6b147e00905fbdebbf8d1d156896f7c04e0f93/640507de-ded6-4733-9b09-51adee7e6b94
+     - https://www.filescan.io/uploads/6694c725f4acda707fe316e2/reports/7d218de9-9a1f-46cb-904d-e45796adcd9c/overview
+     - https://www.abuseipdb.com/check/45.9.74.32
+         - 2024-07-14 23:55:00
+         - WebDAV Malware: \\\\45.9.74.32@8888\davwwwroot\1567.dll,entry
+     - https://www.virustotal.com/gui/ip-address/45.9.74.32
+         - 20/94
+         - Activity related to STRELASTEALER - according to source Cluster25 - This IPV4 is used by STRELASTEALER. StrelaStealer is actively stealing email account credentials from Outlook and Thunderbird, usually delivered in ISO.Upon execution, StrelaStealer searches the '%APPDATA%\Thunderbird\Profiles\' directory for 'logins.json' (account and password) and 'key4.db' (password database) and exfiltrates their contents to the C2 server.
 
-https://cyberdefenders.org/blueteam-ctf-challenges/?content=free&status=not-started&difficulty=easy&categories=malware-analysis%2Cnetwork-forensics%2Cendpoint-forensics%2Cdetection-engineering&os=Windows%2CLinux
+1. Identifying the name of the malicious process helps in understanding the nature of the attack. What is the name of the malicious process ? powershell.exe
+2. Knowing the parent process ID (PID) of the malicious process aids in tracing the process hierarchy and understanding the attack flow. What is the parent PID of the malicious process ? 4120
+3. Determining the file name used by the malware for executing the second-stage payload is crucial for identifying subsequent malicious activities. What is the file name that the malware uses to execute the second-stage payload ? 3435.dll
+4. Identifying the shared directory on the remote server helps trace the resources targeted by the attacker. What is the name of the shared directory being accessed on the remote server ? davwwwroot
+5. What is the MITRE sub-technique ID used by the malware to execute the second-stage payload ? T1218.011
+6. Identifying the username under which the malicious process runs helps in assessing the compromised account and its potential impact. What is the username that the malicious process runs under ? Elon
+7. Knowing the name of the malware family is essential for correlating the attack with known threats and developing appropriate defenses. What is the name of the malware family ? StrelaStealer
