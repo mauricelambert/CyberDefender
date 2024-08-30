@@ -1,0 +1,1938 @@
+Mar 17 19:17:01 KarenHacker CRON[1056]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 19:17:01 KarenHacker CRON[1056]: pam_unix(cron:session): session closed for user root
+Mar 17 19:25:01 KarenHacker CRON[1059]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 19:25:01 KarenHacker CRON[1059]: pam_unix(cron:session): session closed for user root
+Mar 17 19:35:01 KarenHacker CRON[1064]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 19:35:01 KarenHacker CRON[1064]: pam_unix(cron:session): session closed for user root
+Mar 17 19:39:01 KarenHacker CRON[1067]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 19:39:01 KarenHacker CRON[1067]: pam_unix(cron:session): session closed for user root
+Mar 17 19:45:01 KarenHacker CRON[1069]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 19:45:01 KarenHacker CRON[1069]: pam_unix(cron:session): session closed for user root
+Mar 17 19:55:01 KarenHacker CRON[1072]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 19:55:01 KarenHacker CRON[1072]: pam_unix(cron:session): session closed for user root
+Mar 17 20:05:01 KarenHacker CRON[1075]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 20:05:01 KarenHacker CRON[1075]: pam_unix(cron:session): session closed for user root
+Mar 17 20:09:01 KarenHacker CRON[1078]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 20:09:01 KarenHacker CRON[1078]: pam_unix(cron:session): session closed for user root
+Mar 17 20:15:01 KarenHacker CRON[1080]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 20:15:01 KarenHacker CRON[1080]: pam_unix(cron:session): session closed for user root
+Mar 17 20:17:01 KarenHacker CRON[1083]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 20:17:01 KarenHacker CRON[1083]: pam_unix(cron:session): session closed for user root
+Mar 17 20:25:01 KarenHacker CRON[1086]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 20:25:01 KarenHacker CRON[1086]: pam_unix(cron:session): session closed for user root
+Mar 17 20:35:01 KarenHacker CRON[1089]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 20:35:01 KarenHacker CRON[1089]: pam_unix(cron:session): session closed for user root
+Mar 17 20:39:01 KarenHacker CRON[1092]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 20:39:01 KarenHacker CRON[1092]: pam_unix(cron:session): session closed for user root
+Mar 17 20:45:01 KarenHacker CRON[1094]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 20:45:01 KarenHacker CRON[1094]: pam_unix(cron:session): session closed for user root
+Mar 17 20:55:01 KarenHacker CRON[1097]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 20:55:02 KarenHacker CRON[1097]: pam_unix(cron:session): session closed for user root
+Mar 17 21:05:02 KarenHacker CRON[1100]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 21:05:02 KarenHacker CRON[1100]: pam_unix(cron:session): session closed for user root
+Mar 17 21:09:01 KarenHacker CRON[1103]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 21:09:01 KarenHacker CRON[1103]: pam_unix(cron:session): session closed for user root
+Mar 17 21:15:01 KarenHacker CRON[1112]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 21:15:01 KarenHacker CRON[1112]: pam_unix(cron:session): session closed for user root
+Mar 17 21:17:01 KarenHacker CRON[1115]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 21:17:01 KarenHacker CRON[1115]: pam_unix(cron:session): session closed for user root
+Mar 17 21:25:01 KarenHacker CRON[1118]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 21:25:01 KarenHacker CRON[1118]: pam_unix(cron:session): session closed for user root
+Mar 17 21:35:01 KarenHacker CRON[1121]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 21:35:01 KarenHacker CRON[1121]: pam_unix(cron:session): session closed for user root
+Mar 17 21:39:01 KarenHacker CRON[1124]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 21:39:01 KarenHacker CRON[1124]: pam_unix(cron:session): session closed for user root
+Mar 17 21:45:01 KarenHacker CRON[1126]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 21:45:01 KarenHacker CRON[1126]: pam_unix(cron:session): session closed for user root
+Mar 17 21:55:01 KarenHacker CRON[1129]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 21:55:01 KarenHacker CRON[1129]: pam_unix(cron:session): session closed for user root
+Mar 17 22:05:01 KarenHacker CRON[1132]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 22:05:01 KarenHacker CRON[1132]: pam_unix(cron:session): session closed for user root
+Mar 17 22:09:01 KarenHacker CRON[1135]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 22:09:01 KarenHacker CRON[1135]: pam_unix(cron:session): session closed for user root
+Mar 17 22:15:01 KarenHacker CRON[1137]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 22:15:01 KarenHacker CRON[1137]: pam_unix(cron:session): session closed for user root
+Mar 17 22:17:01 KarenHacker CRON[1140]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 22:17:01 KarenHacker CRON[1140]: pam_unix(cron:session): session closed for user root
+Mar 17 22:25:01 KarenHacker CRON[1143]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 22:25:01 KarenHacker CRON[1143]: pam_unix(cron:session): session closed for user root
+Mar 17 22:35:01 KarenHacker CRON[1146]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 22:35:01 KarenHacker CRON[1146]: pam_unix(cron:session): session closed for user root
+Mar 17 22:39:01 KarenHacker CRON[1149]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 22:39:01 KarenHacker CRON[1149]: pam_unix(cron:session): session closed for user root
+Mar 17 22:45:01 KarenHacker CRON[1151]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 22:45:01 KarenHacker CRON[1151]: pam_unix(cron:session): session closed for user root
+Mar 17 22:55:01 KarenHacker CRON[1154]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 22:55:01 KarenHacker CRON[1154]: pam_unix(cron:session): session closed for user root
+Mar 17 23:05:01 KarenHacker CRON[1157]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 23:05:01 KarenHacker CRON[1157]: pam_unix(cron:session): session closed for user root
+Mar 17 23:09:01 KarenHacker CRON[1160]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 23:09:01 KarenHacker CRON[1160]: pam_unix(cron:session): session closed for user root
+Mar 17 23:15:01 KarenHacker CRON[1162]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 23:15:01 KarenHacker CRON[1162]: pam_unix(cron:session): session closed for user root
+Mar 17 23:17:01 KarenHacker CRON[1165]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 23:17:01 KarenHacker CRON[1165]: pam_unix(cron:session): session closed for user root
+Mar 17 23:25:01 KarenHacker CRON[1168]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 23:25:01 KarenHacker CRON[1168]: pam_unix(cron:session): session closed for user root
+Mar 17 23:35:01 KarenHacker CRON[1171]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 23:35:01 KarenHacker CRON[1171]: pam_unix(cron:session): session closed for user root
+Mar 17 23:39:01 KarenHacker CRON[1174]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 23:39:01 KarenHacker CRON[1174]: pam_unix(cron:session): session closed for user root
+Mar 17 23:45:01 KarenHacker CRON[1176]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 23:45:01 KarenHacker CRON[1176]: pam_unix(cron:session): session closed for user root
+Mar 17 23:55:01 KarenHacker CRON[1179]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 23:55:01 KarenHacker CRON[1179]: pam_unix(cron:session): session closed for user root
+Mar 17 23:59:01 KarenHacker CRON[1182]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 17 23:59:01 KarenHacker CRON[1182]: pam_unix(cron:session): session closed for user root
+Mar 18 00:05:01 KarenHacker CRON[1185]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 00:05:01 KarenHacker CRON[1185]: pam_unix(cron:session): session closed for user root
+Mar 18 00:09:01 KarenHacker CRON[1188]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 00:09:01 KarenHacker CRON[1188]: pam_unix(cron:session): session closed for user root
+Mar 18 00:15:01 KarenHacker CRON[1190]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 00:15:01 KarenHacker CRON[1190]: pam_unix(cron:session): session closed for user root
+Mar 18 00:17:01 KarenHacker CRON[1193]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 00:17:01 KarenHacker CRON[1193]: pam_unix(cron:session): session closed for user root
+Mar 18 00:25:01 KarenHacker CRON[1196]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 00:25:01 KarenHacker CRON[1196]: pam_unix(cron:session): session closed for user root
+Mar 18 00:35:01 KarenHacker CRON[1199]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 00:35:01 KarenHacker CRON[1199]: pam_unix(cron:session): session closed for user root
+Mar 18 00:39:01 KarenHacker CRON[1202]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 00:39:01 KarenHacker CRON[1202]: pam_unix(cron:session): session closed for user root
+Mar 18 00:45:01 KarenHacker CRON[1204]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 00:45:01 KarenHacker CRON[1204]: pam_unix(cron:session): session closed for user root
+Mar 18 00:55:01 KarenHacker CRON[1207]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 00:55:01 KarenHacker CRON[1207]: pam_unix(cron:session): session closed for user root
+Mar 18 01:05:01 KarenHacker CRON[1210]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 01:05:01 KarenHacker CRON[1210]: pam_unix(cron:session): session closed for user root
+Mar 18 01:09:01 KarenHacker CRON[1213]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 01:09:01 KarenHacker CRON[1213]: pam_unix(cron:session): session closed for user root
+Mar 18 01:15:01 KarenHacker CRON[1215]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 01:15:01 KarenHacker CRON[1215]: pam_unix(cron:session): session closed for user root
+Mar 18 01:17:01 KarenHacker CRON[1218]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 01:17:01 KarenHacker CRON[1218]: pam_unix(cron:session): session closed for user root
+Mar 18 01:25:01 KarenHacker CRON[1221]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 01:25:01 KarenHacker CRON[1221]: pam_unix(cron:session): session closed for user root
+Mar 18 01:35:01 KarenHacker CRON[1224]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 01:35:01 KarenHacker CRON[1224]: pam_unix(cron:session): session closed for user root
+Mar 18 01:39:01 KarenHacker CRON[1227]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 01:39:01 KarenHacker CRON[1227]: pam_unix(cron:session): session closed for user root
+Mar 18 01:45:01 KarenHacker CRON[1229]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 01:45:01 KarenHacker CRON[1229]: pam_unix(cron:session): session closed for user root
+Mar 18 01:55:01 KarenHacker CRON[1232]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 01:55:01 KarenHacker CRON[1232]: pam_unix(cron:session): session closed for user root
+Mar 18 02:05:01 KarenHacker CRON[1235]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 02:05:01 KarenHacker CRON[1235]: pam_unix(cron:session): session closed for user root
+Mar 18 02:09:01 KarenHacker CRON[1238]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 02:09:01 KarenHacker CRON[1238]: pam_unix(cron:session): session closed for user root
+Mar 18 02:15:01 KarenHacker CRON[1240]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 02:15:01 KarenHacker CRON[1240]: pam_unix(cron:session): session closed for user root
+Mar 18 02:17:01 KarenHacker CRON[1243]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 02:17:01 KarenHacker CRON[1243]: pam_unix(cron:session): session closed for user root
+Mar 18 02:25:01 KarenHacker CRON[1246]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 02:25:01 KarenHacker CRON[1246]: pam_unix(cron:session): session closed for user root
+Mar 18 02:35:01 KarenHacker CRON[1249]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 02:35:01 KarenHacker CRON[1249]: pam_unix(cron:session): session closed for user root
+Mar 18 02:39:01 KarenHacker CRON[1252]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 02:39:01 KarenHacker CRON[1252]: pam_unix(cron:session): session closed for user root
+Mar 18 02:45:01 KarenHacker CRON[1254]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 02:45:01 KarenHacker CRON[1254]: pam_unix(cron:session): session closed for user root
+Mar 18 02:55:01 KarenHacker CRON[1257]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 02:55:01 KarenHacker CRON[1257]: pam_unix(cron:session): session closed for user root
+Mar 18 03:05:01 KarenHacker CRON[1260]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 03:05:01 KarenHacker CRON[1260]: pam_unix(cron:session): session closed for user root
+Mar 18 03:09:01 KarenHacker CRON[1263]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 03:09:01 KarenHacker CRON[1263]: pam_unix(cron:session): session closed for user root
+Mar 18 03:15:01 KarenHacker CRON[1265]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 03:15:01 KarenHacker CRON[1265]: pam_unix(cron:session): session closed for user root
+Mar 18 03:17:01 KarenHacker CRON[1268]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 03:17:01 KarenHacker CRON[1268]: pam_unix(cron:session): session closed for user root
+Mar 18 03:25:01 KarenHacker CRON[1271]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 03:25:01 KarenHacker CRON[1271]: pam_unix(cron:session): session closed for user root
+Mar 18 03:35:01 KarenHacker CRON[1274]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 03:35:01 KarenHacker CRON[1274]: pam_unix(cron:session): session closed for user root
+Mar 18 03:39:01 KarenHacker CRON[1277]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 03:39:01 KarenHacker CRON[1277]: pam_unix(cron:session): session closed for user root
+Mar 18 03:45:01 KarenHacker CRON[1279]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 03:45:01 KarenHacker CRON[1279]: pam_unix(cron:session): session closed for user root
+Mar 18 03:55:01 KarenHacker CRON[1282]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 03:55:01 KarenHacker CRON[1282]: pam_unix(cron:session): session closed for user root
+Mar 18 04:05:01 KarenHacker CRON[1285]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 04:05:01 KarenHacker CRON[1285]: pam_unix(cron:session): session closed for user root
+Mar 18 04:09:01 KarenHacker CRON[1288]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 04:09:01 KarenHacker CRON[1288]: pam_unix(cron:session): session closed for user root
+Mar 18 04:15:01 KarenHacker CRON[1290]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 04:15:01 KarenHacker CRON[1290]: pam_unix(cron:session): session closed for user root
+Mar 18 04:17:01 KarenHacker CRON[1293]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 04:17:01 KarenHacker CRON[1293]: pam_unix(cron:session): session closed for user root
+Mar 18 04:25:01 KarenHacker CRON[1296]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 04:25:01 KarenHacker CRON[1296]: pam_unix(cron:session): session closed for user root
+Mar 18 04:35:01 KarenHacker CRON[1299]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 04:35:01 KarenHacker CRON[1299]: pam_unix(cron:session): session closed for user root
+Mar 18 04:39:01 KarenHacker CRON[1302]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 04:39:01 KarenHacker CRON[1302]: pam_unix(cron:session): session closed for user root
+Mar 18 04:45:01 KarenHacker CRON[1304]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 04:45:01 KarenHacker CRON[1304]: pam_unix(cron:session): session closed for user root
+Mar 18 04:55:01 KarenHacker CRON[1307]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 04:55:01 KarenHacker CRON[1307]: pam_unix(cron:session): session closed for user root
+Mar 18 05:05:01 KarenHacker CRON[1310]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 05:05:01 KarenHacker CRON[1310]: pam_unix(cron:session): session closed for user root
+Mar 18 05:09:01 KarenHacker CRON[1313]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 05:09:01 KarenHacker CRON[1313]: pam_unix(cron:session): session closed for user root
+Mar 18 05:15:01 KarenHacker CRON[1315]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 05:15:01 KarenHacker CRON[1315]: pam_unix(cron:session): session closed for user root
+Mar 18 05:17:01 KarenHacker CRON[1318]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 05:17:01 KarenHacker CRON[1318]: pam_unix(cron:session): session closed for user root
+Mar 18 05:25:01 KarenHacker CRON[1321]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 05:25:01 KarenHacker CRON[1321]: pam_unix(cron:session): session closed for user root
+Mar 18 05:35:01 KarenHacker CRON[1324]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 05:35:01 KarenHacker CRON[1324]: pam_unix(cron:session): session closed for user root
+Mar 18 05:39:01 KarenHacker CRON[1327]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 05:39:01 KarenHacker CRON[1327]: pam_unix(cron:session): session closed for user root
+Mar 18 05:45:01 KarenHacker CRON[1329]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 05:45:01 KarenHacker CRON[1329]: pam_unix(cron:session): session closed for user root
+Mar 18 05:55:01 KarenHacker CRON[1332]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 05:55:01 KarenHacker CRON[1332]: pam_unix(cron:session): session closed for user root
+Mar 18 06:05:01 KarenHacker CRON[1335]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 06:05:01 KarenHacker CRON[1335]: pam_unix(cron:session): session closed for user root
+Mar 18 06:09:01 KarenHacker CRON[1338]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 06:09:01 KarenHacker CRON[1338]: pam_unix(cron:session): session closed for user root
+Mar 18 06:15:01 KarenHacker CRON[1340]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 06:15:01 KarenHacker CRON[1340]: pam_unix(cron:session): session closed for user root
+Mar 18 06:17:01 KarenHacker CRON[1343]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 06:17:01 KarenHacker CRON[1343]: pam_unix(cron:session): session closed for user root
+Mar 18 06:25:01 KarenHacker CRON[1347]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 06:25:01 KarenHacker CRON[1346]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 06:25:01 KarenHacker CRON[1346]: pam_unix(cron:session): session closed for user root
+Mar 18 06:25:01 KarenHacker CRON[1347]: pam_unix(cron:session): session closed for user root
+Mar 18 06:35:01 KarenHacker CRON[1351]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 06:35:01 KarenHacker CRON[1351]: pam_unix(cron:session): session closed for user root
+Mar 18 06:39:01 KarenHacker CRON[1354]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 06:39:01 KarenHacker CRON[1354]: pam_unix(cron:session): session closed for user root
+Mar 18 06:45:01 KarenHacker CRON[1356]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 06:45:01 KarenHacker CRON[1356]: pam_unix(cron:session): session closed for user root
+Mar 18 06:55:01 KarenHacker CRON[1359]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 06:55:01 KarenHacker CRON[1359]: pam_unix(cron:session): session closed for user root
+Mar 18 07:05:01 KarenHacker CRON[1362]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 07:05:01 KarenHacker CRON[1362]: pam_unix(cron:session): session closed for user root
+Mar 18 07:09:01 KarenHacker CRON[1365]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 07:09:01 KarenHacker CRON[1365]: pam_unix(cron:session): session closed for user root
+Mar 18 07:15:01 KarenHacker CRON[1390]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 07:15:01 KarenHacker CRON[1390]: pam_unix(cron:session): session closed for user root
+Mar 18 07:17:01 KarenHacker CRON[1393]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 07:17:01 KarenHacker CRON[1393]: pam_unix(cron:session): session closed for user root
+Mar 18 07:25:01 KarenHacker CRON[1396]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 07:25:01 KarenHacker CRON[1396]: pam_unix(cron:session): session closed for user root
+Mar 18 07:30:01 KarenHacker CRON[1399]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 07:30:01 KarenHacker CRON[1399]: pam_unix(cron:session): session closed for user root
+Mar 18 07:35:01 KarenHacker CRON[1401]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 07:35:01 KarenHacker CRON[1401]: pam_unix(cron:session): session closed for user root
+Mar 18 07:39:01 KarenHacker CRON[1404]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 07:39:01 KarenHacker CRON[1404]: pam_unix(cron:session): session closed for user root
+Mar 18 07:45:01 KarenHacker CRON[1406]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 07:45:01 KarenHacker CRON[1406]: pam_unix(cron:session): session closed for user root
+Mar 18 07:55:01 KarenHacker CRON[1420]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 07:55:01 KarenHacker CRON[1420]: pam_unix(cron:session): session closed for user root
+Mar 18 08:05:01 KarenHacker CRON[1423]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 08:05:01 KarenHacker CRON[1423]: pam_unix(cron:session): session closed for user root
+Mar 18 08:09:01 KarenHacker CRON[1426]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 08:09:01 KarenHacker CRON[1426]: pam_unix(cron:session): session closed for user root
+Mar 18 08:15:01 KarenHacker CRON[1428]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 08:15:01 KarenHacker CRON[1428]: pam_unix(cron:session): session closed for user root
+Mar 18 08:17:01 KarenHacker CRON[1431]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 08:17:01 KarenHacker CRON[1431]: pam_unix(cron:session): session closed for user root
+Mar 18 08:25:01 KarenHacker CRON[1434]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 08:25:01 KarenHacker CRON[1434]: pam_unix(cron:session): session closed for user root
+Mar 18 08:35:01 KarenHacker CRON[1437]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 08:35:01 KarenHacker CRON[1437]: pam_unix(cron:session): session closed for user root
+Mar 18 08:39:01 KarenHacker CRON[1440]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 08:39:01 KarenHacker CRON[1440]: pam_unix(cron:session): session closed for user root
+Mar 18 08:45:01 KarenHacker CRON[1442]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 08:45:01 KarenHacker CRON[1442]: pam_unix(cron:session): session closed for user root
+Mar 18 08:55:01 KarenHacker CRON[1456]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 08:55:01 KarenHacker CRON[1456]: pam_unix(cron:session): session closed for user root
+Mar 18 09:05:01 KarenHacker CRON[1459]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 09:05:01 KarenHacker CRON[1459]: pam_unix(cron:session): session closed for user root
+Mar 18 09:09:01 KarenHacker CRON[1462]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 09:09:01 KarenHacker CRON[1462]: pam_unix(cron:session): session closed for user root
+Mar 18 09:15:01 KarenHacker CRON[1464]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 09:15:01 KarenHacker CRON[1464]: pam_unix(cron:session): session closed for user root
+Mar 18 09:17:01 KarenHacker CRON[1467]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 09:17:01 KarenHacker CRON[1467]: pam_unix(cron:session): session closed for user root
+Mar 18 09:25:01 KarenHacker CRON[1470]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 09:25:01 KarenHacker CRON[1470]: pam_unix(cron:session): session closed for user root
+Mar 18 09:35:01 KarenHacker CRON[1473]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 09:35:01 KarenHacker CRON[1473]: pam_unix(cron:session): session closed for user root
+Mar 18 09:39:01 KarenHacker CRON[1476]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 09:39:01 KarenHacker CRON[1476]: pam_unix(cron:session): session closed for user root
+Mar 18 09:45:01 KarenHacker CRON[1478]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 09:45:01 KarenHacker CRON[1478]: pam_unix(cron:session): session closed for user root
+Mar 18 09:55:01 KarenHacker CRON[1492]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 09:55:01 KarenHacker CRON[1492]: pam_unix(cron:session): session closed for user root
+Mar 18 10:05:01 KarenHacker CRON[1495]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 10:05:01 KarenHacker CRON[1495]: pam_unix(cron:session): session closed for user root
+Mar 18 10:09:01 KarenHacker CRON[1498]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 10:09:01 KarenHacker CRON[1498]: pam_unix(cron:session): session closed for user root
+Mar 18 10:15:01 KarenHacker CRON[1500]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 10:15:01 KarenHacker CRON[1500]: pam_unix(cron:session): session closed for user root
+Mar 18 10:17:01 KarenHacker CRON[1503]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 10:17:01 KarenHacker CRON[1503]: pam_unix(cron:session): session closed for user root
+Mar 18 10:25:01 KarenHacker CRON[1506]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 10:25:01 KarenHacker CRON[1506]: pam_unix(cron:session): session closed for user root
+Mar 18 10:35:01 KarenHacker CRON[1520]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 10:35:01 KarenHacker CRON[1520]: pam_unix(cron:session): session closed for user root
+Mar 18 10:39:01 KarenHacker CRON[1523]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 10:39:01 KarenHacker CRON[1523]: pam_unix(cron:session): session closed for user root
+Mar 18 10:45:01 KarenHacker CRON[1525]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 10:45:01 KarenHacker CRON[1525]: pam_unix(cron:session): session closed for user root
+Mar 18 10:55:01 KarenHacker CRON[1528]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 10:55:01 KarenHacker CRON[1528]: pam_unix(cron:session): session closed for user root
+Mar 18 11:05:01 KarenHacker CRON[1531]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 11:05:01 KarenHacker CRON[1531]: pam_unix(cron:session): session closed for user root
+Mar 18 11:09:01 KarenHacker CRON[1534]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 11:09:01 KarenHacker CRON[1534]: pam_unix(cron:session): session closed for user root
+Mar 18 11:15:01 KarenHacker CRON[1536]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 11:15:01 KarenHacker CRON[1536]: pam_unix(cron:session): session closed for user root
+Mar 18 11:17:01 KarenHacker CRON[1539]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 11:17:01 KarenHacker CRON[1539]: pam_unix(cron:session): session closed for user root
+Mar 18 11:25:01 KarenHacker CRON[1542]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 11:25:01 KarenHacker CRON[1542]: pam_unix(cron:session): session closed for user root
+Mar 18 11:35:01 KarenHacker CRON[1556]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 11:35:01 KarenHacker CRON[1556]: pam_unix(cron:session): session closed for user root
+Mar 18 11:39:01 KarenHacker CRON[1559]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 11:39:01 KarenHacker CRON[1559]: pam_unix(cron:session): session closed for user root
+Mar 18 11:45:01 KarenHacker CRON[1561]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 11:45:01 KarenHacker CRON[1561]: pam_unix(cron:session): session closed for user root
+Mar 18 11:55:01 KarenHacker CRON[1564]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 11:55:01 KarenHacker CRON[1564]: pam_unix(cron:session): session closed for user root
+Mar 18 12:05:02 KarenHacker CRON[1567]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 12:05:02 KarenHacker CRON[1567]: pam_unix(cron:session): session closed for user root
+Mar 18 12:09:01 KarenHacker CRON[1570]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 12:09:01 KarenHacker CRON[1570]: pam_unix(cron:session): session closed for user root
+Mar 18 12:15:01 KarenHacker CRON[1583]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 12:15:01 KarenHacker CRON[1583]: pam_unix(cron:session): session closed for user root
+Mar 18 12:17:01 KarenHacker CRON[1586]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 12:17:01 KarenHacker CRON[1586]: pam_unix(cron:session): session closed for user root
+Mar 18 12:25:01 KarenHacker CRON[1589]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 12:25:01 KarenHacker CRON[1589]: pam_unix(cron:session): session closed for user root
+Mar 18 12:35:01 KarenHacker CRON[1592]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 12:35:01 KarenHacker CRON[1592]: pam_unix(cron:session): session closed for user root
+Mar 18 12:39:01 KarenHacker CRON[1595]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 12:39:01 KarenHacker CRON[1595]: pam_unix(cron:session): session closed for user root
+Mar 18 12:45:01 KarenHacker CRON[1597]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 12:45:01 KarenHacker CRON[1597]: pam_unix(cron:session): session closed for user root
+Mar 18 12:55:01 KarenHacker CRON[1600]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 12:55:01 KarenHacker CRON[1600]: pam_unix(cron:session): session closed for user root
+Mar 18 13:05:01 KarenHacker CRON[1603]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 13:05:01 KarenHacker CRON[1603]: pam_unix(cron:session): session closed for user root
+Mar 18 13:09:01 KarenHacker CRON[1606]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 13:09:01 KarenHacker CRON[1606]: pam_unix(cron:session): session closed for user root
+Mar 18 13:15:01 KarenHacker CRON[1619]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 13:15:01 KarenHacker CRON[1619]: pam_unix(cron:session): session closed for user root
+Mar 18 13:17:01 KarenHacker CRON[1622]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 13:17:01 KarenHacker CRON[1622]: pam_unix(cron:session): session closed for user root
+Mar 18 13:25:01 KarenHacker CRON[1625]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 13:25:01 KarenHacker CRON[1625]: pam_unix(cron:session): session closed for user root
+Mar 18 13:35:01 KarenHacker CRON[1628]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 13:35:01 KarenHacker CRON[1628]: pam_unix(cron:session): session closed for user root
+Mar 18 13:39:01 KarenHacker CRON[1631]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 13:39:01 KarenHacker CRON[1631]: pam_unix(cron:session): session closed for user root
+Mar 18 13:45:01 KarenHacker CRON[1633]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 13:45:01 KarenHacker CRON[1633]: pam_unix(cron:session): session closed for user root
+Mar 18 13:55:01 KarenHacker CRON[1636]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 13:55:01 KarenHacker CRON[1636]: pam_unix(cron:session): session closed for user root
+Mar 18 14:05:01 KarenHacker CRON[1650]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 14:05:01 KarenHacker CRON[1650]: pam_unix(cron:session): session closed for user root
+Mar 18 14:09:01 KarenHacker CRON[1653]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 14:09:01 KarenHacker CRON[1653]: pam_unix(cron:session): session closed for user root
+Mar 18 14:15:01 KarenHacker CRON[1655]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 14:15:01 KarenHacker CRON[1655]: pam_unix(cron:session): session closed for user root
+Mar 18 14:17:01 KarenHacker CRON[1658]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 14:17:01 KarenHacker CRON[1658]: pam_unix(cron:session): session closed for user root
+Mar 18 14:25:01 KarenHacker CRON[1661]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 14:25:01 KarenHacker CRON[1661]: pam_unix(cron:session): session closed for user root
+Mar 18 14:35:01 KarenHacker CRON[1664]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 14:35:01 KarenHacker CRON[1664]: pam_unix(cron:session): session closed for user root
+Mar 18 14:39:01 KarenHacker CRON[1667]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 14:39:01 KarenHacker CRON[1667]: pam_unix(cron:session): session closed for user root
+Mar 18 14:45:01 KarenHacker CRON[1669]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 14:45:01 KarenHacker CRON[1669]: pam_unix(cron:session): session closed for user root
+Mar 18 14:55:01 KarenHacker CRON[1682]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 14:55:01 KarenHacker CRON[1682]: pam_unix(cron:session): session closed for user root
+Mar 18 15:05:01 KarenHacker CRON[1685]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 15:05:01 KarenHacker CRON[1685]: pam_unix(cron:session): session closed for user root
+Mar 18 15:09:01 KarenHacker CRON[1688]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 15:09:01 KarenHacker CRON[1688]: pam_unix(cron:session): session closed for user root
+Mar 18 15:15:01 KarenHacker CRON[1690]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 15:15:01 KarenHacker CRON[1690]: pam_unix(cron:session): session closed for user root
+Mar 18 15:17:01 KarenHacker CRON[1693]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 15:17:01 KarenHacker CRON[1693]: pam_unix(cron:session): session closed for user root
+Mar 18 15:25:01 KarenHacker CRON[1696]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 15:25:01 KarenHacker CRON[1696]: pam_unix(cron:session): session closed for user root
+Mar 18 15:35:01 KarenHacker CRON[1699]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 15:35:01 KarenHacker CRON[1699]: pam_unix(cron:session): session closed for user root
+Mar 18 15:39:01 KarenHacker CRON[1702]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 15:39:01 KarenHacker CRON[1702]: pam_unix(cron:session): session closed for user root
+Mar 18 15:45:01 KarenHacker CRON[1715]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 15:45:01 KarenHacker CRON[1715]: pam_unix(cron:session): session closed for user root
+Mar 18 15:55:01 KarenHacker CRON[1718]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 15:55:01 KarenHacker CRON[1718]: pam_unix(cron:session): session closed for user root
+Mar 18 16:05:01 KarenHacker CRON[1721]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 16:05:01 KarenHacker CRON[1721]: pam_unix(cron:session): session closed for user root
+Mar 18 16:09:01 KarenHacker CRON[1724]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 16:09:01 KarenHacker CRON[1724]: pam_unix(cron:session): session closed for user root
+Mar 18 16:15:01 KarenHacker CRON[1726]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 16:15:01 KarenHacker CRON[1726]: pam_unix(cron:session): session closed for user root
+Mar 18 16:17:01 KarenHacker CRON[1729]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 16:17:01 KarenHacker CRON[1729]: pam_unix(cron:session): session closed for user root
+Mar 18 16:25:01 KarenHacker CRON[1732]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 16:25:01 KarenHacker CRON[1732]: pam_unix(cron:session): session closed for user root
+Mar 18 16:35:01 KarenHacker CRON[1745]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 16:35:01 KarenHacker CRON[1745]: pam_unix(cron:session): session closed for user root
+Mar 18 16:39:01 KarenHacker CRON[1748]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 16:39:01 KarenHacker CRON[1748]: pam_unix(cron:session): session closed for user root
+Mar 18 16:45:01 KarenHacker CRON[1750]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 16:45:01 KarenHacker CRON[1750]: pam_unix(cron:session): session closed for user root
+Mar 18 16:55:01 KarenHacker CRON[1753]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 16:55:01 KarenHacker CRON[1753]: pam_unix(cron:session): session closed for user root
+Mar 18 17:05:01 KarenHacker CRON[1756]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 17:05:01 KarenHacker CRON[1756]: pam_unix(cron:session): session closed for user root
+Mar 18 17:09:01 KarenHacker CRON[1759]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 17:09:01 KarenHacker CRON[1759]: pam_unix(cron:session): session closed for user root
+Mar 18 17:15:01 KarenHacker CRON[1761]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 17:15:01 KarenHacker CRON[1761]: pam_unix(cron:session): session closed for user root
+Mar 18 17:17:01 KarenHacker CRON[1764]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 17:17:01 KarenHacker CRON[1764]: pam_unix(cron:session): session closed for user root
+Mar 18 17:25:01 KarenHacker CRON[1778]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 17:25:01 KarenHacker CRON[1778]: pam_unix(cron:session): session closed for user root
+Mar 18 17:35:01 KarenHacker CRON[1781]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 17:35:01 KarenHacker CRON[1781]: pam_unix(cron:session): session closed for user root
+Mar 18 17:39:01 KarenHacker CRON[1784]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 17:39:01 KarenHacker CRON[1784]: pam_unix(cron:session): session closed for user root
+Mar 18 17:45:01 KarenHacker CRON[1786]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 17:45:01 KarenHacker CRON[1786]: pam_unix(cron:session): session closed for user root
+Mar 18 17:55:01 KarenHacker CRON[1789]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 17:55:01 KarenHacker CRON[1789]: pam_unix(cron:session): session closed for user root
+Mar 18 18:05:01 KarenHacker CRON[1792]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 18:05:01 KarenHacker CRON[1792]: pam_unix(cron:session): session closed for user root
+Mar 18 18:09:01 KarenHacker CRON[1795]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 18:09:01 KarenHacker CRON[1795]: pam_unix(cron:session): session closed for user root
+Mar 18 18:15:01 KarenHacker CRON[1797]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 18:15:01 KarenHacker CRON[1797]: pam_unix(cron:session): session closed for user root
+Mar 18 18:17:01 KarenHacker CRON[1810]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 18:17:01 KarenHacker CRON[1810]: pam_unix(cron:session): session closed for user root
+Mar 18 18:25:01 KarenHacker CRON[1813]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 18:25:01 KarenHacker CRON[1813]: pam_unix(cron:session): session closed for user root
+Mar 18 18:35:01 KarenHacker CRON[1816]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 18:35:01 KarenHacker CRON[1816]: pam_unix(cron:session): session closed for user root
+Mar 18 18:39:01 KarenHacker CRON[1819]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 18:39:01 KarenHacker CRON[1819]: pam_unix(cron:session): session closed for user root
+Mar 18 18:45:01 KarenHacker CRON[1821]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 18:45:01 KarenHacker CRON[1821]: pam_unix(cron:session): session closed for user root
+Mar 18 18:55:01 KarenHacker CRON[1824]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 18:55:01 KarenHacker CRON[1824]: pam_unix(cron:session): session closed for user root
+Mar 18 19:05:01 KarenHacker CRON[1827]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 19:05:01 KarenHacker CRON[1827]: pam_unix(cron:session): session closed for user root
+Mar 18 19:09:01 KarenHacker CRON[1830]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 19:09:01 KarenHacker CRON[1830]: pam_unix(cron:session): session closed for user root
+Mar 18 19:15:01 KarenHacker CRON[1832]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 19:15:01 KarenHacker CRON[1832]: pam_unix(cron:session): session closed for user root
+Mar 18 19:17:01 KarenHacker CRON[1846]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 19:17:01 KarenHacker CRON[1846]: pam_unix(cron:session): session closed for user root
+Mar 18 19:25:01 KarenHacker CRON[1849]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 19:25:01 KarenHacker CRON[1849]: pam_unix(cron:session): session closed for user root
+Mar 18 19:35:01 KarenHacker CRON[1854]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 19:35:01 KarenHacker CRON[1854]: pam_unix(cron:session): session closed for user root
+Mar 18 19:39:01 KarenHacker CRON[1857]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 19:39:01 KarenHacker CRON[1857]: pam_unix(cron:session): session closed for user root
+Mar 18 19:45:01 KarenHacker CRON[1859]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 19:45:01 KarenHacker CRON[1859]: pam_unix(cron:session): session closed for user root
+Mar 18 19:55:01 KarenHacker CRON[1862]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 19:55:01 KarenHacker CRON[1862]: pam_unix(cron:session): session closed for user root
+Mar 18 20:05:01 KarenHacker CRON[1865]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 20:05:01 KarenHacker CRON[1865]: pam_unix(cron:session): session closed for user root
+Mar 18 20:09:01 KarenHacker CRON[1879]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 20:09:01 KarenHacker CRON[1879]: pam_unix(cron:session): session closed for user root
+Mar 18 20:15:01 KarenHacker CRON[1881]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 20:15:01 KarenHacker CRON[1881]: pam_unix(cron:session): session closed for user root
+Mar 18 20:17:01 KarenHacker CRON[1884]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 20:17:01 KarenHacker CRON[1884]: pam_unix(cron:session): session closed for user root
+Mar 18 20:25:01 KarenHacker CRON[1887]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 20:25:01 KarenHacker CRON[1887]: pam_unix(cron:session): session closed for user root
+Mar 18 20:35:01 KarenHacker CRON[1890]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 20:35:01 KarenHacker CRON[1890]: pam_unix(cron:session): session closed for user root
+Mar 18 20:39:01 KarenHacker CRON[1893]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 20:39:01 KarenHacker CRON[1893]: pam_unix(cron:session): session closed for user root
+Mar 18 20:45:01 KarenHacker CRON[1895]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 20:45:01 KarenHacker CRON[1895]: pam_unix(cron:session): session closed for user root
+Mar 18 20:55:01 KarenHacker CRON[1898]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 20:55:01 KarenHacker CRON[1898]: pam_unix(cron:session): session closed for user root
+Mar 18 21:05:01 KarenHacker CRON[1912]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 21:05:01 KarenHacker CRON[1912]: pam_unix(cron:session): session closed for user root
+Mar 18 21:09:01 KarenHacker CRON[1915]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 21:09:01 KarenHacker CRON[1915]: pam_unix(cron:session): session closed for user root
+Mar 18 21:15:01 KarenHacker CRON[1917]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 21:15:01 KarenHacker CRON[1917]: pam_unix(cron:session): session closed for user root
+Mar 18 21:17:01 KarenHacker CRON[1920]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 21:17:01 KarenHacker CRON[1920]: pam_unix(cron:session): session closed for user root
+Mar 18 21:25:01 KarenHacker CRON[1923]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 21:25:01 KarenHacker CRON[1923]: pam_unix(cron:session): session closed for user root
+Mar 18 21:35:01 KarenHacker CRON[1926]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 21:35:01 KarenHacker CRON[1926]: pam_unix(cron:session): session closed for user root
+Mar 18 21:39:01 KarenHacker CRON[1929]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 21:39:01 KarenHacker CRON[1929]: pam_unix(cron:session): session closed for user root
+Mar 18 21:45:01 KarenHacker CRON[1931]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 21:45:01 KarenHacker CRON[1931]: pam_unix(cron:session): session closed for user root
+Mar 18 21:55:01 KarenHacker CRON[1945]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 21:55:01 KarenHacker CRON[1945]: pam_unix(cron:session): session closed for user root
+Mar 18 22:05:01 KarenHacker CRON[1948]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 22:05:01 KarenHacker CRON[1948]: pam_unix(cron:session): session closed for user root
+Mar 18 22:09:01 KarenHacker CRON[1951]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 22:09:01 KarenHacker CRON[1951]: pam_unix(cron:session): session closed for user root
+Mar 18 22:15:01 KarenHacker CRON[1953]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 22:15:01 KarenHacker CRON[1953]: pam_unix(cron:session): session closed for user root
+Mar 18 22:17:01 KarenHacker CRON[1956]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 22:17:01 KarenHacker CRON[1956]: pam_unix(cron:session): session closed for user root
+Mar 18 22:25:01 KarenHacker CRON[1959]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 22:25:01 KarenHacker CRON[1959]: pam_unix(cron:session): session closed for user root
+Mar 18 22:35:01 KarenHacker CRON[1962]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 22:35:01 KarenHacker CRON[1962]: pam_unix(cron:session): session closed for user root
+Mar 18 22:39:01 KarenHacker CRON[1965]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 22:39:01 KarenHacker CRON[1965]: pam_unix(cron:session): session closed for user root
+Mar 18 22:45:01 KarenHacker CRON[1978]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 22:45:01 KarenHacker CRON[1978]: pam_unix(cron:session): session closed for user root
+Mar 18 22:55:01 KarenHacker CRON[1981]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 22:55:01 KarenHacker CRON[1981]: pam_unix(cron:session): session closed for user root
+Mar 18 23:05:01 KarenHacker CRON[1984]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 23:05:01 KarenHacker CRON[1984]: pam_unix(cron:session): session closed for user root
+Mar 18 23:09:01 KarenHacker CRON[1987]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 23:09:01 KarenHacker CRON[1987]: pam_unix(cron:session): session closed for user root
+Mar 18 23:15:01 KarenHacker CRON[1989]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 23:15:01 KarenHacker CRON[1989]: pam_unix(cron:session): session closed for user root
+Mar 18 23:17:01 KarenHacker CRON[1992]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 23:17:01 KarenHacker CRON[1992]: pam_unix(cron:session): session closed for user root
+Mar 18 23:25:01 KarenHacker CRON[1995]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 23:25:01 KarenHacker CRON[1995]: pam_unix(cron:session): session closed for user root
+Mar 18 23:35:01 KarenHacker CRON[2008]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 23:35:01 KarenHacker CRON[2008]: pam_unix(cron:session): session closed for user root
+Mar 18 23:39:01 KarenHacker CRON[2011]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 23:39:01 KarenHacker CRON[2011]: pam_unix(cron:session): session closed for user root
+Mar 18 23:45:01 KarenHacker CRON[2013]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 23:45:01 KarenHacker CRON[2013]: pam_unix(cron:session): session closed for user root
+Mar 18 23:55:01 KarenHacker CRON[2016]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 23:55:01 KarenHacker CRON[2016]: pam_unix(cron:session): session closed for user root
+Mar 18 23:59:01 KarenHacker CRON[2019]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 18 23:59:01 KarenHacker CRON[2019]: pam_unix(cron:session): session closed for user root
+Mar 19 00:05:01 KarenHacker CRON[2022]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 00:05:01 KarenHacker CRON[2022]: pam_unix(cron:session): session closed for user root
+Mar 19 00:09:01 KarenHacker CRON[2025]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 00:09:01 KarenHacker CRON[2025]: pam_unix(cron:session): session closed for user root
+Mar 19 00:15:01 KarenHacker CRON[2027]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 00:15:01 KarenHacker CRON[2027]: pam_unix(cron:session): session closed for user root
+Mar 19 00:17:01 KarenHacker CRON[2030]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 00:17:01 KarenHacker CRON[2030]: pam_unix(cron:session): session closed for user root
+Mar 19 00:25:01 KarenHacker CRON[2033]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 00:25:01 KarenHacker CRON[2033]: pam_unix(cron:session): session closed for user root
+Mar 19 00:35:01 KarenHacker CRON[2047]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 00:35:01 KarenHacker CRON[2047]: pam_unix(cron:session): session closed for user root
+Mar 19 00:39:01 KarenHacker CRON[2050]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 00:39:01 KarenHacker CRON[2050]: pam_unix(cron:session): session closed for user root
+Mar 19 00:45:01 KarenHacker CRON[2052]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 00:45:01 KarenHacker CRON[2052]: pam_unix(cron:session): session closed for user root
+Mar 19 00:55:01 KarenHacker CRON[2055]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 00:55:01 KarenHacker CRON[2055]: pam_unix(cron:session): session closed for user root
+Mar 19 01:05:01 KarenHacker CRON[2058]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 01:05:01 KarenHacker CRON[2058]: pam_unix(cron:session): session closed for user root
+Mar 19 01:09:01 KarenHacker CRON[2061]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 01:09:01 KarenHacker CRON[2061]: pam_unix(cron:session): session closed for user root
+Mar 19 01:15:01 KarenHacker CRON[2063]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 01:15:01 KarenHacker CRON[2063]: pam_unix(cron:session): session closed for user root
+Mar 19 01:17:01 KarenHacker CRON[2077]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 01:17:01 KarenHacker CRON[2077]: pam_unix(cron:session): session closed for user root
+Mar 19 01:25:01 KarenHacker CRON[2080]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 01:25:01 KarenHacker CRON[2080]: pam_unix(cron:session): session closed for user root
+Mar 19 01:35:01 KarenHacker CRON[2083]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 01:35:01 KarenHacker CRON[2083]: pam_unix(cron:session): session closed for user root
+Mar 19 01:39:01 KarenHacker CRON[2086]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 01:39:01 KarenHacker CRON[2086]: pam_unix(cron:session): session closed for user root
+Mar 19 01:45:01 KarenHacker CRON[2088]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 01:45:01 KarenHacker CRON[2088]: pam_unix(cron:session): session closed for user root
+Mar 19 01:55:01 KarenHacker CRON[2091]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 01:55:01 KarenHacker CRON[2091]: pam_unix(cron:session): session closed for user root
+Mar 19 02:05:01 KarenHacker CRON[2105]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 02:05:01 KarenHacker CRON[2105]: pam_unix(cron:session): session closed for user root
+Mar 19 02:09:01 KarenHacker CRON[2108]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 02:09:01 KarenHacker CRON[2108]: pam_unix(cron:session): session closed for user root
+Mar 19 02:15:01 KarenHacker CRON[2110]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 02:15:01 KarenHacker CRON[2110]: pam_unix(cron:session): session closed for user root
+Mar 19 02:17:01 KarenHacker CRON[2113]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 02:17:01 KarenHacker CRON[2113]: pam_unix(cron:session): session closed for user root
+Mar 19 02:25:01 KarenHacker CRON[2116]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 02:25:01 KarenHacker CRON[2116]: pam_unix(cron:session): session closed for user root
+Mar 19 02:35:01 KarenHacker CRON[2119]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 02:35:01 KarenHacker CRON[2119]: pam_unix(cron:session): session closed for user root
+Mar 19 02:39:01 KarenHacker CRON[2122]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 02:39:01 KarenHacker CRON[2122]: pam_unix(cron:session): session closed for user root
+Mar 19 02:45:01 KarenHacker CRON[2124]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 02:45:01 KarenHacker CRON[2124]: pam_unix(cron:session): session closed for user root
+Mar 19 02:55:01 KarenHacker CRON[2127]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 02:55:01 KarenHacker CRON[2127]: pam_unix(cron:session): session closed for user root
+Mar 19 03:05:02 KarenHacker CRON[2141]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 03:05:02 KarenHacker CRON[2141]: pam_unix(cron:session): session closed for user root
+Mar 19 03:09:01 KarenHacker CRON[2144]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 03:09:01 KarenHacker CRON[2144]: pam_unix(cron:session): session closed for user root
+Mar 19 03:15:01 KarenHacker CRON[2146]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 03:15:01 KarenHacker CRON[2146]: pam_unix(cron:session): session closed for user root
+Mar 19 03:17:01 KarenHacker CRON[2149]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 03:17:01 KarenHacker CRON[2149]: pam_unix(cron:session): session closed for user root
+Mar 19 03:25:01 KarenHacker CRON[2152]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 03:25:01 KarenHacker CRON[2152]: pam_unix(cron:session): session closed for user root
+Mar 19 03:35:01 KarenHacker CRON[2155]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 03:35:01 KarenHacker CRON[2155]: pam_unix(cron:session): session closed for user root
+Mar 19 03:39:01 KarenHacker CRON[2158]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 03:39:01 KarenHacker CRON[2158]: pam_unix(cron:session): session closed for user root
+Mar 19 03:45:01 KarenHacker CRON[2160]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 03:45:01 KarenHacker CRON[2160]: pam_unix(cron:session): session closed for user root
+Mar 19 03:55:01 KarenHacker CRON[2174]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 03:55:01 KarenHacker CRON[2174]: pam_unix(cron:session): session closed for user root
+Mar 19 04:05:01 KarenHacker CRON[2177]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 04:05:01 KarenHacker CRON[2177]: pam_unix(cron:session): session closed for user root
+Mar 19 04:09:01 KarenHacker CRON[2180]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 04:09:01 KarenHacker CRON[2180]: pam_unix(cron:session): session closed for user root
+Mar 19 04:15:01 KarenHacker CRON[2182]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 04:15:01 KarenHacker CRON[2182]: pam_unix(cron:session): session closed for user root
+Mar 19 04:17:01 KarenHacker CRON[2185]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 04:17:01 KarenHacker CRON[2185]: pam_unix(cron:session): session closed for user root
+Mar 19 04:25:01 KarenHacker CRON[2188]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 04:25:01 KarenHacker CRON[2188]: pam_unix(cron:session): session closed for user root
+Mar 19 04:35:01 KarenHacker CRON[2191]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 04:35:01 KarenHacker CRON[2191]: pam_unix(cron:session): session closed for user root
+Mar 19 04:39:01 KarenHacker CRON[2194]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 04:39:01 KarenHacker CRON[2194]: pam_unix(cron:session): session closed for user root
+Mar 19 04:45:01 KarenHacker CRON[2196]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 04:45:01 KarenHacker CRON[2196]: pam_unix(cron:session): session closed for user root
+Mar 19 04:55:01 KarenHacker CRON[2210]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 04:55:01 KarenHacker CRON[2210]: pam_unix(cron:session): session closed for user root
+Mar 19 05:05:01 KarenHacker CRON[2213]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 05:05:01 KarenHacker CRON[2213]: pam_unix(cron:session): session closed for user root
+Mar 19 05:09:01 KarenHacker CRON[2216]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 05:09:01 KarenHacker CRON[2216]: pam_unix(cron:session): session closed for user root
+Mar 19 05:15:01 KarenHacker CRON[2218]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 05:15:01 KarenHacker CRON[2218]: pam_unix(cron:session): session closed for user root
+Mar 19 05:17:01 KarenHacker CRON[2221]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 05:17:01 KarenHacker CRON[2221]: pam_unix(cron:session): session closed for user root
+Mar 19 05:25:01 KarenHacker CRON[2224]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 05:25:01 KarenHacker CRON[2224]: pam_unix(cron:session): session closed for user root
+Mar 19 05:35:01 KarenHacker CRON[2227]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 05:35:01 KarenHacker CRON[2227]: pam_unix(cron:session): session closed for user root
+Mar 19 05:39:01 KarenHacker CRON[2241]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 05:39:01 KarenHacker CRON[2241]: pam_unix(cron:session): session closed for user root
+Mar 19 05:45:01 KarenHacker CRON[2243]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 05:45:01 KarenHacker CRON[2243]: pam_unix(cron:session): session closed for user root
+Mar 19 05:55:01 KarenHacker CRON[2246]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 05:55:01 KarenHacker CRON[2246]: pam_unix(cron:session): session closed for user root
+Mar 19 06:05:01 KarenHacker CRON[2249]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 06:05:01 KarenHacker CRON[2249]: pam_unix(cron:session): session closed for user root
+Mar 19 06:09:01 KarenHacker CRON[2252]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 06:09:01 KarenHacker CRON[2252]: pam_unix(cron:session): session closed for user root
+Mar 19 06:15:01 KarenHacker CRON[2254]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 06:15:01 KarenHacker CRON[2254]: pam_unix(cron:session): session closed for user root
+Mar 19 06:17:01 KarenHacker CRON[2257]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 06:17:01 KarenHacker CRON[2257]: pam_unix(cron:session): session closed for user root
+Mar 19 06:25:01 KarenHacker CRON[2261]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 06:25:01 KarenHacker CRON[2260]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 06:25:01 KarenHacker CRON[2260]: pam_unix(cron:session): session closed for user root
+Mar 19 06:25:01 KarenHacker CRON[2261]: pam_unix(cron:session): session closed for user root
+Mar 19 06:35:01 KarenHacker CRON[2276]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 06:35:01 KarenHacker CRON[2276]: pam_unix(cron:session): session closed for user root
+Mar 19 06:39:01 KarenHacker CRON[2279]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 06:39:01 KarenHacker CRON[2279]: pam_unix(cron:session): session closed for user root
+Mar 19 06:45:01 KarenHacker CRON[2281]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 06:45:01 KarenHacker CRON[2281]: pam_unix(cron:session): session closed for user root
+Mar 19 06:55:01 KarenHacker CRON[2284]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 06:55:01 KarenHacker CRON[2284]: pam_unix(cron:session): session closed for user root
+Mar 19 07:05:01 KarenHacker CRON[2287]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 07:05:01 KarenHacker CRON[2287]: pam_unix(cron:session): session closed for user root
+Mar 19 07:09:01 KarenHacker CRON[2290]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 07:09:01 KarenHacker CRON[2290]: pam_unix(cron:session): session closed for user root
+Mar 19 07:15:01 KarenHacker CRON[2303]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 07:15:01 KarenHacker CRON[2303]: pam_unix(cron:session): session closed for user root
+Mar 19 07:17:01 KarenHacker CRON[2306]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 07:17:01 KarenHacker CRON[2306]: pam_unix(cron:session): session closed for user root
+Mar 19 07:25:01 KarenHacker CRON[2309]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 07:25:01 KarenHacker CRON[2309]: pam_unix(cron:session): session closed for user root
+Mar 19 07:30:01 KarenHacker CRON[2312]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 07:30:01 KarenHacker CRON[2312]: pam_unix(cron:session): session closed for user root
+Mar 19 07:35:01 KarenHacker CRON[2314]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 07:35:01 KarenHacker CRON[2314]: pam_unix(cron:session): session closed for user root
+Mar 19 07:39:01 KarenHacker CRON[2317]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 07:39:01 KarenHacker CRON[2317]: pam_unix(cron:session): session closed for user root
+Mar 19 07:45:01 KarenHacker CRON[2319]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 07:45:01 KarenHacker CRON[2319]: pam_unix(cron:session): session closed for user root
+Mar 19 07:55:01 KarenHacker CRON[2322]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 07:55:01 KarenHacker CRON[2322]: pam_unix(cron:session): session closed for user root
+Mar 19 08:05:01 KarenHacker CRON[2325]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 08:05:01 KarenHacker CRON[2325]: pam_unix(cron:session): session closed for user root
+Mar 19 08:09:01 KarenHacker CRON[2339]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 08:09:01 KarenHacker CRON[2339]: pam_unix(cron:session): session closed for user root
+Mar 19 08:15:01 KarenHacker CRON[2341]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 08:15:01 KarenHacker CRON[2341]: pam_unix(cron:session): session closed for user root
+Mar 19 08:17:01 KarenHacker CRON[2344]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 08:17:01 KarenHacker CRON[2344]: pam_unix(cron:session): session closed for user root
+Mar 19 08:25:01 KarenHacker CRON[2347]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 08:25:01 KarenHacker CRON[2347]: pam_unix(cron:session): session closed for user root
+Mar 19 08:35:01 KarenHacker CRON[2350]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 08:35:01 KarenHacker CRON[2350]: pam_unix(cron:session): session closed for user root
+Mar 19 08:39:01 KarenHacker CRON[2353]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 08:39:01 KarenHacker CRON[2353]: pam_unix(cron:session): session closed for user root
+Mar 19 08:45:01 KarenHacker CRON[2355]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 08:45:01 KarenHacker CRON[2355]: pam_unix(cron:session): session closed for user root
+Mar 19 08:55:01 KarenHacker CRON[2358]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 08:55:01 KarenHacker CRON[2358]: pam_unix(cron:session): session closed for user root
+Mar 19 09:05:01 KarenHacker CRON[2372]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 09:05:01 KarenHacker CRON[2372]: pam_unix(cron:session): session closed for user root
+Mar 19 09:09:01 KarenHacker CRON[2375]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 09:09:01 KarenHacker CRON[2375]: pam_unix(cron:session): session closed for user root
+Mar 19 09:15:01 KarenHacker CRON[2377]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 09:15:01 KarenHacker CRON[2377]: pam_unix(cron:session): session closed for user root
+Mar 19 09:17:01 KarenHacker CRON[2380]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 09:17:01 KarenHacker CRON[2380]: pam_unix(cron:session): session closed for user root
+Mar 19 09:25:01 KarenHacker CRON[2383]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 09:25:01 KarenHacker CRON[2383]: pam_unix(cron:session): session closed for user root
+Mar 19 09:35:01 KarenHacker CRON[2386]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 09:35:01 KarenHacker CRON[2386]: pam_unix(cron:session): session closed for user root
+Mar 19 09:39:01 KarenHacker CRON[2389]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 09:39:01 KarenHacker CRON[2389]: pam_unix(cron:session): session closed for user root
+Mar 19 09:45:01 KarenHacker CRON[2391]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 09:45:01 KarenHacker CRON[2391]: pam_unix(cron:session): session closed for user root
+Mar 19 09:55:01 KarenHacker CRON[2405]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 09:55:01 KarenHacker CRON[2405]: pam_unix(cron:session): session closed for user root
+Mar 19 10:05:01 KarenHacker CRON[2408]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 10:05:01 KarenHacker CRON[2408]: pam_unix(cron:session): session closed for user root
+Mar 19 10:09:01 KarenHacker CRON[2411]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 10:09:01 KarenHacker CRON[2411]: pam_unix(cron:session): session closed for user root
+Mar 19 10:15:01 KarenHacker CRON[2413]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 10:15:01 KarenHacker CRON[2413]: pam_unix(cron:session): session closed for user root
+Mar 19 10:17:01 KarenHacker CRON[2416]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 10:17:01 KarenHacker CRON[2416]: pam_unix(cron:session): session closed for user root
+Mar 19 10:25:01 KarenHacker CRON[2419]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 10:25:01 KarenHacker CRON[2419]: pam_unix(cron:session): session closed for user root
+Mar 19 10:35:01 KarenHacker CRON[2422]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 10:35:01 KarenHacker CRON[2422]: pam_unix(cron:session): session closed for user root
+Mar 19 10:39:01 KarenHacker CRON[2425]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 10:39:01 KarenHacker CRON[2425]: pam_unix(cron:session): session closed for user root
+Mar 19 10:45:01 KarenHacker CRON[2427]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 10:45:01 KarenHacker CRON[2427]: pam_unix(cron:session): session closed for user root
+Mar 19 10:55:01 KarenHacker CRON[2441]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 10:55:01 KarenHacker CRON[2441]: pam_unix(cron:session): session closed for user root
+Mar 19 11:05:01 KarenHacker CRON[2444]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 11:05:01 KarenHacker CRON[2444]: pam_unix(cron:session): session closed for user root
+Mar 19 11:09:01 KarenHacker CRON[2447]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 11:09:01 KarenHacker CRON[2447]: pam_unix(cron:session): session closed for user root
+Mar 19 11:15:01 KarenHacker CRON[2449]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 11:15:01 KarenHacker CRON[2449]: pam_unix(cron:session): session closed for user root
+Mar 19 11:17:01 KarenHacker CRON[2452]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 11:17:01 KarenHacker CRON[2452]: pam_unix(cron:session): session closed for user root
+Mar 19 11:25:01 KarenHacker CRON[2455]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 11:25:01 KarenHacker CRON[2455]: pam_unix(cron:session): session closed for user root
+Mar 19 11:35:01 KarenHacker CRON[2458]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 11:35:01 KarenHacker CRON[2458]: pam_unix(cron:session): session closed for user root
+Mar 19 11:39:01 KarenHacker CRON[2461]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 11:39:01 KarenHacker CRON[2461]: pam_unix(cron:session): session closed for user root
+Mar 19 11:45:01 KarenHacker CRON[2474]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 11:45:01 KarenHacker CRON[2474]: pam_unix(cron:session): session closed for user root
+Mar 19 11:55:01 KarenHacker CRON[2477]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 11:55:01 KarenHacker CRON[2477]: pam_unix(cron:session): session closed for user root
+Mar 19 12:05:01 KarenHacker CRON[2480]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 12:05:01 KarenHacker CRON[2480]: pam_unix(cron:session): session closed for user root
+Mar 19 12:09:01 KarenHacker CRON[2483]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 12:09:01 KarenHacker CRON[2483]: pam_unix(cron:session): session closed for user root
+Mar 19 12:15:01 KarenHacker CRON[2485]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 12:15:01 KarenHacker CRON[2485]: pam_unix(cron:session): session closed for user root
+Mar 19 12:17:01 KarenHacker CRON[2488]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 12:17:01 KarenHacker CRON[2488]: pam_unix(cron:session): session closed for user root
+Mar 19 12:25:01 KarenHacker CRON[2491]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 12:25:01 KarenHacker CRON[2491]: pam_unix(cron:session): session closed for user root
+Mar 19 12:35:01 KarenHacker CRON[2494]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 12:35:01 KarenHacker CRON[2494]: pam_unix(cron:session): session closed for user root
+Mar 19 12:39:01 KarenHacker CRON[2507]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 12:39:01 KarenHacker CRON[2507]: pam_unix(cron:session): session closed for user root
+Mar 19 12:45:01 KarenHacker CRON[2509]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 12:45:01 KarenHacker CRON[2509]: pam_unix(cron:session): session closed for user root
+Mar 19 12:55:01 KarenHacker CRON[2512]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 12:55:01 KarenHacker CRON[2512]: pam_unix(cron:session): session closed for user root
+Mar 19 13:05:01 KarenHacker CRON[2515]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 13:05:01 KarenHacker CRON[2515]: pam_unix(cron:session): session closed for user root
+Mar 19 13:09:01 KarenHacker CRON[2518]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 13:09:01 KarenHacker CRON[2518]: pam_unix(cron:session): session closed for user root
+Mar 19 13:15:01 KarenHacker CRON[2520]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 13:15:01 KarenHacker CRON[2520]: pam_unix(cron:session): session closed for user root
+Mar 19 13:17:01 KarenHacker CRON[2523]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 13:17:01 KarenHacker CRON[2523]: pam_unix(cron:session): session closed for user root
+Mar 19 13:25:01 KarenHacker CRON[2537]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 13:25:01 KarenHacker CRON[2537]: pam_unix(cron:session): session closed for user root
+Mar 19 13:35:01 KarenHacker CRON[2540]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 13:35:01 KarenHacker CRON[2540]: pam_unix(cron:session): session closed for user root
+Mar 19 13:39:01 KarenHacker CRON[2543]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 13:39:01 KarenHacker CRON[2543]: pam_unix(cron:session): session closed for user root
+Mar 19 13:45:01 KarenHacker CRON[2545]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 13:45:01 KarenHacker CRON[2545]: pam_unix(cron:session): session closed for user root
+Mar 19 13:55:01 KarenHacker CRON[2548]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 13:55:01 KarenHacker CRON[2548]: pam_unix(cron:session): session closed for user root
+Mar 19 14:05:01 KarenHacker CRON[2551]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 14:05:01 KarenHacker CRON[2551]: pam_unix(cron:session): session closed for user root
+Mar 19 14:09:01 KarenHacker CRON[2554]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 14:09:01 KarenHacker CRON[2554]: pam_unix(cron:session): session closed for user root
+Mar 19 14:15:01 KarenHacker CRON[2556]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 14:15:01 KarenHacker CRON[2556]: pam_unix(cron:session): session closed for user root
+Mar 19 14:17:01 KarenHacker CRON[2559]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 14:17:01 KarenHacker CRON[2559]: pam_unix(cron:session): session closed for user root
+Mar 19 14:25:01 KarenHacker CRON[2573]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 14:25:01 KarenHacker CRON[2573]: pam_unix(cron:session): session closed for user root
+Mar 19 14:35:01 KarenHacker CRON[2576]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 14:35:01 KarenHacker CRON[2576]: pam_unix(cron:session): session closed for user root
+Mar 19 14:39:01 KarenHacker CRON[2579]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 14:39:01 KarenHacker CRON[2579]: pam_unix(cron:session): session closed for user root
+Mar 19 14:45:01 KarenHacker CRON[2581]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 14:45:01 KarenHacker CRON[2581]: pam_unix(cron:session): session closed for user root
+Mar 19 14:55:01 KarenHacker CRON[2584]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 14:55:01 KarenHacker CRON[2584]: pam_unix(cron:session): session closed for user root
+Mar 19 15:05:01 KarenHacker CRON[2587]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 15:05:01 KarenHacker CRON[2587]: pam_unix(cron:session): session closed for user root
+Mar 19 15:09:01 KarenHacker CRON[2601]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 15:09:01 KarenHacker CRON[2601]: pam_unix(cron:session): session closed for user root
+Mar 19 15:15:01 KarenHacker CRON[2603]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 15:15:01 KarenHacker CRON[2603]: pam_unix(cron:session): session closed for user root
+Mar 19 15:17:01 KarenHacker CRON[2606]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 15:17:01 KarenHacker CRON[2606]: pam_unix(cron:session): session closed for user root
+Mar 19 15:25:01 KarenHacker CRON[2609]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 15:25:01 KarenHacker CRON[2609]: pam_unix(cron:session): session closed for user root
+Mar 19 15:35:01 KarenHacker CRON[2612]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 15:35:01 KarenHacker CRON[2612]: pam_unix(cron:session): session closed for user root
+Mar 19 15:39:01 KarenHacker CRON[2615]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 15:39:01 KarenHacker CRON[2615]: pam_unix(cron:session): session closed for user root
+Mar 19 15:45:01 KarenHacker CRON[2617]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 15:45:01 KarenHacker CRON[2617]: pam_unix(cron:session): session closed for user root
+Mar 19 15:55:01 KarenHacker CRON[2620]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 15:55:01 KarenHacker CRON[2620]: pam_unix(cron:session): session closed for user root
+Mar 19 16:05:01 KarenHacker CRON[2633]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 16:05:01 KarenHacker CRON[2633]: pam_unix(cron:session): session closed for user root
+Mar 19 16:09:01 KarenHacker CRON[2636]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 16:09:01 KarenHacker CRON[2636]: pam_unix(cron:session): session closed for user root
+Mar 19 16:15:01 KarenHacker CRON[2638]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 16:15:01 KarenHacker CRON[2638]: pam_unix(cron:session): session closed for user root
+Mar 19 16:17:01 KarenHacker CRON[2641]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 16:17:01 KarenHacker CRON[2641]: pam_unix(cron:session): session closed for user root
+Mar 19 16:25:01 KarenHacker CRON[2644]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 16:25:01 KarenHacker CRON[2644]: pam_unix(cron:session): session closed for user root
+Mar 19 16:35:01 KarenHacker CRON[2647]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 16:35:01 KarenHacker CRON[2647]: pam_unix(cron:session): session closed for user root
+Mar 19 16:39:01 KarenHacker CRON[2650]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 16:39:01 KarenHacker CRON[2650]: pam_unix(cron:session): session closed for user root
+Mar 19 16:45:01 KarenHacker CRON[2652]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 16:45:01 KarenHacker CRON[2652]: pam_unix(cron:session): session closed for user root
+Mar 19 16:55:01 KarenHacker CRON[2666]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 16:55:01 KarenHacker CRON[2666]: pam_unix(cron:session): session closed for user root
+Mar 19 17:05:01 KarenHacker CRON[2669]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 17:05:01 KarenHacker CRON[2669]: pam_unix(cron:session): session closed for user root
+Mar 19 17:09:01 KarenHacker CRON[2672]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 17:09:01 KarenHacker CRON[2672]: pam_unix(cron:session): session closed for user root
+Mar 19 17:15:01 KarenHacker CRON[2674]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 17:15:01 KarenHacker CRON[2674]: pam_unix(cron:session): session closed for user root
+Mar 19 17:17:01 KarenHacker CRON[2677]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 17:17:01 KarenHacker CRON[2677]: pam_unix(cron:session): session closed for user root
+Mar 19 17:25:01 KarenHacker CRON[2680]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 17:25:01 KarenHacker CRON[2680]: pam_unix(cron:session): session closed for user root
+Mar 19 17:35:01 KarenHacker CRON[2683]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 17:35:01 KarenHacker CRON[2683]: pam_unix(cron:session): session closed for user root
+Mar 19 17:39:01 KarenHacker CRON[2686]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 17:39:01 KarenHacker CRON[2686]: pam_unix(cron:session): session closed for user root
+Mar 19 17:45:01 KarenHacker CRON[2699]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 17:45:01 KarenHacker CRON[2699]: pam_unix(cron:session): session closed for user root
+Mar 19 17:55:01 KarenHacker CRON[2702]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 17:55:01 KarenHacker CRON[2702]: pam_unix(cron:session): session closed for user root
+Mar 19 18:05:02 KarenHacker CRON[2705]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 18:05:02 KarenHacker CRON[2705]: pam_unix(cron:session): session closed for user root
+Mar 19 18:09:01 KarenHacker CRON[2708]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 18:09:01 KarenHacker CRON[2708]: pam_unix(cron:session): session closed for user root
+Mar 19 18:15:01 KarenHacker CRON[2710]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 18:15:01 KarenHacker CRON[2710]: pam_unix(cron:session): session closed for user root
+Mar 19 18:17:01 KarenHacker CRON[2713]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 18:17:01 KarenHacker CRON[2713]: pam_unix(cron:session): session closed for user root
+Mar 19 18:25:01 KarenHacker CRON[2716]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 18:25:01 KarenHacker CRON[2716]: pam_unix(cron:session): session closed for user root
+Mar 19 18:35:01 KarenHacker CRON[2719]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 18:35:01 KarenHacker CRON[2719]: pam_unix(cron:session): session closed for user root
+Mar 19 18:39:01 KarenHacker CRON[2722]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 18:39:01 KarenHacker CRON[2722]: pam_unix(cron:session): session closed for user root
+Mar 19 18:45:01 KarenHacker CRON[2735]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 18:45:01 KarenHacker CRON[2735]: pam_unix(cron:session): session closed for user root
+Mar 19 18:55:01 KarenHacker CRON[2738]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 18:55:01 KarenHacker CRON[2738]: pam_unix(cron:session): session closed for user root
+Mar 19 19:05:01 KarenHacker CRON[2741]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 19:05:01 KarenHacker CRON[2741]: pam_unix(cron:session): session closed for user root
+Mar 19 19:09:01 KarenHacker CRON[2744]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 19:09:01 KarenHacker CRON[2744]: pam_unix(cron:session): session closed for user root
+Mar 19 19:15:01 KarenHacker CRON[2746]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 19:15:01 KarenHacker CRON[2746]: pam_unix(cron:session): session closed for user root
+Mar 19 19:17:01 KarenHacker CRON[2749]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 19:17:01 KarenHacker CRON[2749]: pam_unix(cron:session): session closed for user root
+Mar 19 19:25:01 KarenHacker CRON[2752]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 19:25:01 KarenHacker CRON[2752]: pam_unix(cron:session): session closed for user root
+Mar 19 19:35:01 KarenHacker CRON[2757]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 19:35:01 KarenHacker CRON[2757]: pam_unix(cron:session): session closed for user root
+Mar 19 19:39:01 KarenHacker CRON[2771]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 19:39:01 KarenHacker CRON[2771]: pam_unix(cron:session): session closed for user root
+Mar 19 19:45:01 KarenHacker CRON[2773]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 19:45:01 KarenHacker CRON[2773]: pam_unix(cron:session): session closed for user root
+Mar 19 19:55:01 KarenHacker CRON[2776]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 19:55:01 KarenHacker CRON[2776]: pam_unix(cron:session): session closed for user root
+Mar 19 20:05:01 KarenHacker CRON[2779]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 20:05:01 KarenHacker CRON[2779]: pam_unix(cron:session): session closed for user root
+Mar 19 20:09:01 KarenHacker CRON[2782]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 20:09:01 KarenHacker CRON[2782]: pam_unix(cron:session): session closed for user root
+Mar 19 20:15:01 KarenHacker CRON[2784]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 20:15:01 KarenHacker CRON[2784]: pam_unix(cron:session): session closed for user root
+Mar 19 20:17:01 KarenHacker CRON[2787]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 20:17:01 KarenHacker CRON[2787]: pam_unix(cron:session): session closed for user root
+Mar 19 20:25:01 KarenHacker CRON[2790]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 20:25:01 KarenHacker CRON[2790]: pam_unix(cron:session): session closed for user root
+Mar 19 20:35:01 KarenHacker CRON[2804]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 20:35:01 KarenHacker CRON[2804]: pam_unix(cron:session): session closed for user root
+Mar 19 20:39:01 KarenHacker CRON[2807]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 20:39:01 KarenHacker CRON[2807]: pam_unix(cron:session): session closed for user root
+Mar 19 20:45:01 KarenHacker CRON[2809]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 20:45:01 KarenHacker CRON[2809]: pam_unix(cron:session): session closed for user root
+Mar 19 20:55:01 KarenHacker CRON[2812]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 20:55:01 KarenHacker CRON[2812]: pam_unix(cron:session): session closed for user root
+Mar 19 21:05:01 KarenHacker CRON[2815]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 21:05:01 KarenHacker CRON[2815]: pam_unix(cron:session): session closed for user root
+Mar 19 21:09:01 KarenHacker CRON[2818]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 21:09:01 KarenHacker CRON[2818]: pam_unix(cron:session): session closed for user root
+Mar 19 21:15:01 KarenHacker CRON[2820]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 21:15:01 KarenHacker CRON[2820]: pam_unix(cron:session): session closed for user root
+Mar 19 21:17:01 KarenHacker CRON[2823]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 21:17:01 KarenHacker CRON[2823]: pam_unix(cron:session): session closed for user root
+Mar 19 21:25:01 KarenHacker CRON[2837]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 21:25:01 KarenHacker CRON[2837]: pam_unix(cron:session): session closed for user root
+Mar 19 21:35:01 KarenHacker CRON[2840]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 21:35:01 KarenHacker CRON[2840]: pam_unix(cron:session): session closed for user root
+Mar 19 21:39:01 KarenHacker CRON[2843]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 21:39:01 KarenHacker CRON[2843]: pam_unix(cron:session): session closed for user root
+Mar 19 21:45:01 KarenHacker CRON[2845]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 21:45:01 KarenHacker CRON[2845]: pam_unix(cron:session): session closed for user root
+Mar 19 21:55:01 KarenHacker CRON[2848]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 21:55:01 KarenHacker CRON[2848]: pam_unix(cron:session): session closed for user root
+Mar 19 22:05:01 KarenHacker CRON[2851]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 22:05:01 KarenHacker CRON[2851]: pam_unix(cron:session): session closed for user root
+Mar 19 22:09:01 KarenHacker CRON[2865]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 22:09:01 KarenHacker CRON[2865]: pam_unix(cron:session): session closed for user root
+Mar 19 22:15:01 KarenHacker CRON[2867]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 22:15:01 KarenHacker CRON[2867]: pam_unix(cron:session): session closed for user root
+Mar 19 22:17:01 KarenHacker CRON[2870]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 22:17:01 KarenHacker CRON[2870]: pam_unix(cron:session): session closed for user root
+Mar 19 22:25:01 KarenHacker CRON[2873]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 22:25:01 KarenHacker CRON[2873]: pam_unix(cron:session): session closed for user root
+Mar 19 22:35:01 KarenHacker CRON[2876]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 22:35:01 KarenHacker CRON[2876]: pam_unix(cron:session): session closed for user root
+Mar 19 22:39:01 KarenHacker CRON[2879]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 22:39:01 KarenHacker CRON[2879]: pam_unix(cron:session): session closed for user root
+Mar 19 22:45:01 KarenHacker CRON[2881]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 22:45:01 KarenHacker CRON[2881]: pam_unix(cron:session): session closed for user root
+Mar 19 22:55:01 KarenHacker CRON[2884]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 22:55:01 KarenHacker CRON[2884]: pam_unix(cron:session): session closed for user root
+Mar 19 23:05:01 KarenHacker CRON[2898]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 23:05:01 KarenHacker CRON[2898]: pam_unix(cron:session): session closed for user root
+Mar 19 23:09:01 KarenHacker CRON[2901]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 23:09:01 KarenHacker CRON[2901]: pam_unix(cron:session): session closed for user root
+Mar 19 23:15:01 KarenHacker CRON[2903]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 23:15:01 KarenHacker CRON[2903]: pam_unix(cron:session): session closed for user root
+Mar 19 23:17:01 KarenHacker CRON[2906]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 23:17:01 KarenHacker CRON[2906]: pam_unix(cron:session): session closed for user root
+Mar 19 23:25:01 KarenHacker CRON[2909]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 23:25:01 KarenHacker CRON[2909]: pam_unix(cron:session): session closed for user root
+Mar 19 23:35:01 KarenHacker CRON[2912]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 23:35:01 KarenHacker CRON[2912]: pam_unix(cron:session): session closed for user root
+Mar 19 23:39:01 KarenHacker CRON[2915]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 23:39:01 KarenHacker CRON[2915]: pam_unix(cron:session): session closed for user root
+Mar 19 23:45:01 KarenHacker CRON[2917]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 23:45:01 KarenHacker CRON[2917]: pam_unix(cron:session): session closed for user root
+Mar 19 23:55:01 KarenHacker CRON[2920]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 23:55:01 KarenHacker CRON[2920]: pam_unix(cron:session): session closed for user root
+Mar 19 23:59:01 KarenHacker CRON[2933]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 19 23:59:01 KarenHacker CRON[2933]: pam_unix(cron:session): session closed for user root
+Mar 20 00:05:01 KarenHacker CRON[2936]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 00:05:01 KarenHacker CRON[2936]: pam_unix(cron:session): session closed for user root
+Mar 20 00:09:01 KarenHacker CRON[2939]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 00:09:01 KarenHacker CRON[2939]: pam_unix(cron:session): session closed for user root
+Mar 20 00:15:01 KarenHacker CRON[2941]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 00:15:01 KarenHacker CRON[2941]: pam_unix(cron:session): session closed for user root
+Mar 20 00:17:01 KarenHacker CRON[2944]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 00:17:01 KarenHacker CRON[2944]: pam_unix(cron:session): session closed for user root
+Mar 20 00:25:01 KarenHacker CRON[2947]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 00:25:01 KarenHacker CRON[2947]: pam_unix(cron:session): session closed for user root
+Mar 20 00:35:01 KarenHacker CRON[2950]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 00:35:01 KarenHacker CRON[2950]: pam_unix(cron:session): session closed for user root
+Mar 20 00:39:01 KarenHacker CRON[2953]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 00:39:01 KarenHacker CRON[2953]: pam_unix(cron:session): session closed for user root
+Mar 20 00:45:01 KarenHacker CRON[2955]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 00:45:01 KarenHacker CRON[2955]: pam_unix(cron:session): session closed for user root
+Mar 20 00:55:01 KarenHacker CRON[2969]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 00:55:01 KarenHacker CRON[2969]: pam_unix(cron:session): session closed for user root
+Mar 20 01:05:01 KarenHacker CRON[2972]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 01:05:01 KarenHacker CRON[2972]: pam_unix(cron:session): session closed for user root
+Mar 20 01:09:01 KarenHacker CRON[2975]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 01:09:01 KarenHacker CRON[2975]: pam_unix(cron:session): session closed for user root
+Mar 20 01:15:01 KarenHacker CRON[2977]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 01:15:01 KarenHacker CRON[2977]: pam_unix(cron:session): session closed for user root
+Mar 20 01:17:01 KarenHacker CRON[2980]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 01:17:01 KarenHacker CRON[2980]: pam_unix(cron:session): session closed for user root
+Mar 20 01:25:01 KarenHacker CRON[2983]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 01:25:01 KarenHacker CRON[2983]: pam_unix(cron:session): session closed for user root
+Mar 20 01:35:01 KarenHacker CRON[2986]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 01:35:01 KarenHacker CRON[2986]: pam_unix(cron:session): session closed for user root
+Mar 20 01:39:01 KarenHacker CRON[2989]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 01:39:01 KarenHacker CRON[2989]: pam_unix(cron:session): session closed for user root
+Mar 20 01:45:01 KarenHacker CRON[3002]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 01:45:01 KarenHacker CRON[3002]: pam_unix(cron:session): session closed for user root
+Mar 20 01:55:01 KarenHacker CRON[3005]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 01:55:01 KarenHacker CRON[3005]: pam_unix(cron:session): session closed for user root
+Mar 20 02:05:01 KarenHacker CRON[3008]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 02:05:01 KarenHacker CRON[3008]: pam_unix(cron:session): session closed for user root
+Mar 20 02:09:01 KarenHacker CRON[3011]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 02:09:01 KarenHacker CRON[3011]: pam_unix(cron:session): session closed for user root
+Mar 20 02:15:01 KarenHacker CRON[3013]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 02:15:01 KarenHacker CRON[3013]: pam_unix(cron:session): session closed for user root
+Mar 20 02:17:01 KarenHacker CRON[3016]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 02:17:01 KarenHacker CRON[3016]: pam_unix(cron:session): session closed for user root
+Mar 20 02:25:01 KarenHacker CRON[3019]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 02:25:01 KarenHacker CRON[3019]: pam_unix(cron:session): session closed for user root
+Mar 20 02:35:01 KarenHacker CRON[3033]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 02:35:01 KarenHacker CRON[3033]: pam_unix(cron:session): session closed for user root
+Mar 20 02:39:01 KarenHacker CRON[3036]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 02:39:01 KarenHacker CRON[3036]: pam_unix(cron:session): session closed for user root
+Mar 20 02:45:01 KarenHacker CRON[3038]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 02:45:01 KarenHacker CRON[3038]: pam_unix(cron:session): session closed for user root
+Mar 20 02:55:01 KarenHacker CRON[3041]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 02:55:01 KarenHacker CRON[3041]: pam_unix(cron:session): session closed for user root
+Mar 20 03:05:01 KarenHacker CRON[3044]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 03:05:01 KarenHacker CRON[3044]: pam_unix(cron:session): session closed for user root
+Mar 20 03:09:01 KarenHacker CRON[3047]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 03:09:01 KarenHacker CRON[3047]: pam_unix(cron:session): session closed for user root
+Mar 20 03:15:01 KarenHacker CRON[3049]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 03:15:01 KarenHacker CRON[3049]: pam_unix(cron:session): session closed for user root
+Mar 20 03:17:01 KarenHacker CRON[3052]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 03:17:01 KarenHacker CRON[3052]: pam_unix(cron:session): session closed for user root
+Mar 20 03:25:01 KarenHacker CRON[3066]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 03:25:01 KarenHacker CRON[3066]: pam_unix(cron:session): session closed for user root
+Mar 20 03:35:01 KarenHacker CRON[3069]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 03:35:01 KarenHacker CRON[3069]: pam_unix(cron:session): session closed for user root
+Mar 20 03:39:01 KarenHacker CRON[3072]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 03:39:01 KarenHacker CRON[3072]: pam_unix(cron:session): session closed for user root
+Mar 20 03:45:01 KarenHacker CRON[3074]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 03:45:01 KarenHacker CRON[3074]: pam_unix(cron:session): session closed for user root
+Mar 20 03:55:01 KarenHacker CRON[3077]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 03:55:01 KarenHacker CRON[3077]: pam_unix(cron:session): session closed for user root
+Mar 20 04:05:01 KarenHacker CRON[3080]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 04:05:01 KarenHacker CRON[3080]: pam_unix(cron:session): session closed for user root
+Mar 20 04:09:01 KarenHacker CRON[3083]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 04:09:01 KarenHacker CRON[3083]: pam_unix(cron:session): session closed for user root
+Mar 20 04:15:01 KarenHacker CRON[3085]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 04:15:01 KarenHacker CRON[3085]: pam_unix(cron:session): session closed for user root
+Mar 20 04:17:01 KarenHacker CRON[3088]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 04:17:01 KarenHacker CRON[3088]: pam_unix(cron:session): session closed for user root
+Mar 20 04:25:01 KarenHacker CRON[3101]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 04:25:01 KarenHacker CRON[3101]: pam_unix(cron:session): session closed for user root
+Mar 20 04:35:01 KarenHacker CRON[3104]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 04:35:01 KarenHacker CRON[3104]: pam_unix(cron:session): session closed for user root
+Mar 20 04:39:01 KarenHacker CRON[3107]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 04:39:01 KarenHacker CRON[3107]: pam_unix(cron:session): session closed for user root
+Mar 20 04:45:01 KarenHacker CRON[3109]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 04:45:01 KarenHacker CRON[3109]: pam_unix(cron:session): session closed for user root
+Mar 20 04:55:01 KarenHacker CRON[3112]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 04:55:01 KarenHacker CRON[3112]: pam_unix(cron:session): session closed for user root
+Mar 20 05:05:01 KarenHacker CRON[3115]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 05:05:01 KarenHacker CRON[3115]: pam_unix(cron:session): session closed for user root
+Mar 20 05:09:01 KarenHacker CRON[3118]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 05:09:01 KarenHacker CRON[3118]: pam_unix(cron:session): session closed for user root
+Mar 20 05:15:01 KarenHacker CRON[3131]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 05:15:01 KarenHacker CRON[3131]: pam_unix(cron:session): session closed for user root
+Mar 20 05:17:01 KarenHacker CRON[3134]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 05:17:01 KarenHacker CRON[3134]: pam_unix(cron:session): session closed for user root
+Mar 20 05:25:01 KarenHacker CRON[3137]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 05:25:01 KarenHacker CRON[3137]: pam_unix(cron:session): session closed for user root
+Mar 20 05:35:01 KarenHacker CRON[3140]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 05:35:01 KarenHacker CRON[3140]: pam_unix(cron:session): session closed for user root
+Mar 20 05:39:01 KarenHacker CRON[3143]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 05:39:01 KarenHacker CRON[3143]: pam_unix(cron:session): session closed for user root
+Mar 20 05:45:01 KarenHacker CRON[3145]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 05:45:01 KarenHacker CRON[3145]: pam_unix(cron:session): session closed for user root
+Mar 20 05:55:01 KarenHacker CRON[3148]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 05:55:01 KarenHacker CRON[3148]: pam_unix(cron:session): session closed for user root
+Mar 20 06:05:01 KarenHacker CRON[3162]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 06:05:01 KarenHacker CRON[3162]: pam_unix(cron:session): session closed for user root
+Mar 20 06:09:01 KarenHacker CRON[3165]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 06:09:01 KarenHacker CRON[3165]: pam_unix(cron:session): session closed for user root
+Mar 20 06:15:01 KarenHacker CRON[3167]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 06:15:01 KarenHacker CRON[3167]: pam_unix(cron:session): session closed for user root
+Mar 20 06:17:01 KarenHacker CRON[3170]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 06:17:01 KarenHacker CRON[3170]: pam_unix(cron:session): session closed for user root
+Mar 20 06:25:01 KarenHacker CRON[3173]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 06:25:01 KarenHacker CRON[3174]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 06:25:01 KarenHacker CRON[3173]: pam_unix(cron:session): session closed for user root
+Mar 20 06:25:01 KarenHacker CRON[3174]: pam_unix(cron:session): session closed for user root
+Mar 20 06:35:01 KarenHacker CRON[3178]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 06:35:01 KarenHacker CRON[3178]: pam_unix(cron:session): session closed for user root
+Mar 20 06:39:01 KarenHacker CRON[3181]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 06:39:01 KarenHacker CRON[3181]: pam_unix(cron:session): session closed for user root
+Mar 20 06:45:01 KarenHacker CRON[3183]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 06:45:01 KarenHacker CRON[3183]: pam_unix(cron:session): session closed for user root
+Mar 20 06:55:01 KarenHacker CRON[3186]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 06:55:01 KarenHacker CRON[3186]: pam_unix(cron:session): session closed for user root
+Mar 20 07:05:01 KarenHacker CRON[3200]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 07:05:01 KarenHacker CRON[3200]: pam_unix(cron:session): session closed for user root
+Mar 20 07:09:01 KarenHacker CRON[3203]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 07:09:01 KarenHacker CRON[3203]: pam_unix(cron:session): session closed for user root
+Mar 20 07:15:01 KarenHacker CRON[3205]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 07:15:01 KarenHacker CRON[3205]: pam_unix(cron:session): session closed for user root
+Mar 20 07:17:01 KarenHacker CRON[3208]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 07:17:01 KarenHacker CRON[3208]: pam_unix(cron:session): session closed for user root
+Mar 20 07:25:01 KarenHacker CRON[3211]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 07:25:01 KarenHacker CRON[3211]: pam_unix(cron:session): session closed for user root
+Mar 20 07:30:01 KarenHacker CRON[3214]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 07:30:01 KarenHacker CRON[3214]: pam_unix(cron:session): session closed for user root
+Mar 20 07:35:01 KarenHacker CRON[3216]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 07:35:01 KarenHacker CRON[3216]: pam_unix(cron:session): session closed for user root
+Mar 20 07:39:01 KarenHacker CRON[3219]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 07:39:01 KarenHacker CRON[3219]: pam_unix(cron:session): session closed for user root
+Mar 20 07:45:01 KarenHacker CRON[3221]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 07:45:01 KarenHacker CRON[3221]: pam_unix(cron:session): session closed for user root
+Mar 20 07:55:01 KarenHacker CRON[3235]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 07:55:01 KarenHacker CRON[3235]: pam_unix(cron:session): session closed for user root
+Mar 20 08:05:01 KarenHacker CRON[3238]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 08:05:01 KarenHacker CRON[3238]: pam_unix(cron:session): session closed for user root
+Mar 20 08:09:01 KarenHacker CRON[3241]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 08:09:01 KarenHacker CRON[3241]: pam_unix(cron:session): session closed for user root
+Mar 20 08:15:01 KarenHacker CRON[3243]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 08:15:01 KarenHacker CRON[3243]: pam_unix(cron:session): session closed for user root
+Mar 20 08:17:01 KarenHacker CRON[3246]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 08:17:01 KarenHacker CRON[3246]: pam_unix(cron:session): session closed for user root
+Mar 20 08:25:01 KarenHacker CRON[3249]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 08:25:01 KarenHacker CRON[3249]: pam_unix(cron:session): session closed for user root
+Mar 20 08:35:01 KarenHacker CRON[3252]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 08:35:01 KarenHacker CRON[3252]: pam_unix(cron:session): session closed for user root
+Mar 20 08:39:01 KarenHacker CRON[3255]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 08:39:01 KarenHacker CRON[3255]: pam_unix(cron:session): session closed for user root
+Mar 20 08:45:01 KarenHacker CRON[3268]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 08:45:01 KarenHacker CRON[3268]: pam_unix(cron:session): session closed for user root
+Mar 20 08:55:01 KarenHacker CRON[3271]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 08:55:01 KarenHacker CRON[3271]: pam_unix(cron:session): session closed for user root
+Mar 20 09:05:01 KarenHacker CRON[3274]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 09:05:02 KarenHacker CRON[3274]: pam_unix(cron:session): session closed for user root
+Mar 20 09:09:01 KarenHacker CRON[3277]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 09:09:01 KarenHacker CRON[3277]: pam_unix(cron:session): session closed for user root
+Mar 20 09:15:01 KarenHacker CRON[3279]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 09:15:01 KarenHacker CRON[3279]: pam_unix(cron:session): session closed for user root
+Mar 20 09:17:01 KarenHacker CRON[3282]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 09:17:01 KarenHacker CRON[3282]: pam_unix(cron:session): session closed for user root
+Mar 20 09:25:01 KarenHacker CRON[3285]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 09:25:01 KarenHacker CRON[3285]: pam_unix(cron:session): session closed for user root
+Mar 20 09:35:01 KarenHacker CRON[3288]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 09:35:01 KarenHacker CRON[3288]: pam_unix(cron:session): session closed for user root
+Mar 20 09:39:01 KarenHacker CRON[3291]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 09:39:01 KarenHacker CRON[3291]: pam_unix(cron:session): session closed for user root
+Mar 20 09:45:01 KarenHacker CRON[3303]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 09:45:01 KarenHacker CRON[3303]: pam_unix(cron:session): session closed for user root
+Mar 20 09:55:01 KarenHacker CRON[3306]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 09:55:01 KarenHacker CRON[3306]: pam_unix(cron:session): session closed for user root
+Mar 20 10:05:01 KarenHacker CRON[3309]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 10:05:01 KarenHacker CRON[3309]: pam_unix(cron:session): session closed for user root
+Mar 20 10:09:01 KarenHacker CRON[3312]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 10:09:01 KarenHacker CRON[3312]: pam_unix(cron:session): session closed for user root
+Mar 20 10:15:01 KarenHacker CRON[3314]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 10:15:01 KarenHacker CRON[3314]: pam_unix(cron:session): session closed for user root
+Mar 20 10:17:01 KarenHacker CRON[3317]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 10:17:01 KarenHacker CRON[3317]: pam_unix(cron:session): session closed for user root
+Mar 20 10:25:01 KarenHacker CRON[3320]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 10:25:01 KarenHacker CRON[3320]: pam_unix(cron:session): session closed for user root
+Mar 20 10:35:01 KarenHacker CRON[3333]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 10:35:01 KarenHacker CRON[3333]: pam_unix(cron:session): session closed for user root
+Mar 20 10:39:01 KarenHacker CRON[3336]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 10:39:01 KarenHacker CRON[3336]: pam_unix(cron:session): session closed for user root
+Mar 20 10:45:01 KarenHacker CRON[3338]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 10:45:01 KarenHacker CRON[3338]: pam_unix(cron:session): session closed for user root
+Mar 20 10:55:01 KarenHacker CRON[3341]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 10:55:01 KarenHacker CRON[3341]: pam_unix(cron:session): session closed for user root
+Mar 20 11:05:01 KarenHacker CRON[3344]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 11:05:01 KarenHacker CRON[3344]: pam_unix(cron:session): session closed for user root
+Mar 20 11:09:01 KarenHacker CRON[3347]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 11:09:01 KarenHacker CRON[3347]: pam_unix(cron:session): session closed for user root
+Mar 20 11:15:01 KarenHacker CRON[3360]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 11:15:01 KarenHacker CRON[3360]: pam_unix(cron:session): session closed for user root
+Mar 20 11:17:01 KarenHacker CRON[3363]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 11:17:01 KarenHacker CRON[3363]: pam_unix(cron:session): session closed for user root
+Mar 20 11:23:42 KarenHacker gdm-password]: pam_unix(gdm-password:session): session opened for user root by (uid=0)
+Mar 20 11:23:42 KarenHacker systemd: pam_unix(systemd-user:session): session opened for user root by (uid=0)
+Mar 20 11:23:42 KarenHacker systemd-logind[455]: New session 589 of user root.
+Mar 20 11:23:45 KarenHacker polkitd(authority=local): Registered Authentication Agent for unix-session:589 (system bus name :1.114 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Mar 20 11:25:01 KarenHacker CRON[3910]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 11:25:01 KarenHacker CRON[3910]: pam_unix(cron:session): session closed for user root
+Mar 20 11:26:22 KarenHacker su[4060]: Successful su for postgres by root
+Mar 20 11:26:22 KarenHacker su[4060]: + ??? root:postgres
+Mar 20 11:26:22 KarenHacker su[4060]: pam_unix(su:session): session opened for user postgres by (uid=0)
+Mar 20 11:26:22 KarenHacker su[4060]: pam_systemd(su:session): Cannot create session: Already occupied by a session
+Mar 20 11:26:22 KarenHacker su[4060]: pam_unix(su:session): session closed for user postgres
+Mar 20 11:26:22 KarenHacker su[4074]: Successful su for postgres by root
+Mar 20 11:26:22 KarenHacker su[4074]: + ??? root:postgres
+Mar 20 11:26:22 KarenHacker su[4074]: pam_unix(su:session): session opened for user postgres by (uid=0)
+Mar 20 11:26:22 KarenHacker su[4074]: pam_systemd(su:session): Cannot create session: Already occupied by a session
+Mar 20 11:26:22 KarenHacker su[4074]: pam_unix(su:session): session closed for user postgres
+Mar 20 11:26:22 KarenHacker su[4081]: Successful su for postgres by root
+Mar 20 11:26:22 KarenHacker su[4081]: + /dev/pts/0 root:postgres
+Mar 20 11:26:22 KarenHacker su[4081]: pam_unix(su:session): session opened for user postgres by (uid=0)
+Mar 20 11:26:22 KarenHacker su[4081]: pam_systemd(su:session): Cannot create session: Already occupied by a session
+Mar 20 11:26:22 KarenHacker su[4081]: pam_unix(su:session): session closed for user postgres
+Mar 20 11:26:22 KarenHacker su[4094]: Successful su for postgres by root
+Mar 20 11:26:22 KarenHacker su[4094]: + /dev/pts/0 root:postgres
+Mar 20 11:26:22 KarenHacker su[4094]: pam_unix(su:session): session opened for user postgres by (uid=0)
+Mar 20 11:26:22 KarenHacker su[4094]: pam_systemd(su:session): Cannot create session: Already occupied by a session
+Mar 20 11:26:22 KarenHacker su[4094]: pam_unix(su:session): session closed for user postgres
+Mar 20 11:26:22 KarenHacker su[4101]: Successful su for postgres by root
+Mar 20 11:26:22 KarenHacker su[4101]: + /dev/pts/0 root:postgres
+Mar 20 11:26:22 KarenHacker su[4101]: pam_unix(su:session): session opened for user postgres by (uid=0)
+Mar 20 11:26:22 KarenHacker su[4101]: pam_systemd(su:session): Cannot create session: Already occupied by a session
+Mar 20 11:26:23 KarenHacker su[4101]: pam_unix(su:session): session closed for user postgres
+Mar 20 11:26:23 KarenHacker su[4114]: Successful su for postgres by root
+Mar 20 11:26:23 KarenHacker su[4114]: + /dev/pts/0 root:postgres
+Mar 20 11:26:23 KarenHacker su[4114]: pam_unix(su:session): session opened for user postgres by (uid=0)
+Mar 20 11:26:23 KarenHacker su[4114]: pam_systemd(su:session): Cannot create session: Already occupied by a session
+Mar 20 11:26:23 KarenHacker su[4114]: pam_unix(su:session): session closed for user postgres
+Mar 20 11:35:01 KarenHacker CRON[4363]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 11:35:01 KarenHacker CRON[4363]: pam_unix(cron:session): session closed for user root
+Mar 20 11:39:01 KarenHacker CRON[4379]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 11:39:01 KarenHacker CRON[4379]: pam_unix(cron:session): session closed for user root
+Mar 20 11:45:01 KarenHacker CRON[4395]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 11:45:01 KarenHacker CRON[4395]: pam_unix(cron:session): session closed for user root
+Mar 20 11:55:01 KarenHacker CRON[4421]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 11:55:01 KarenHacker CRON[4421]: pam_unix(cron:session): session closed for user root
+Mar 20 12:05:01 KarenHacker CRON[4457]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 12:05:01 KarenHacker CRON[4457]: pam_unix(cron:session): session closed for user root
+Mar 20 12:09:01 KarenHacker CRON[4469]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 12:09:01 KarenHacker CRON[4469]: pam_unix(cron:session): session closed for user root
+Mar 20 12:15:01 KarenHacker CRON[4485]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 12:15:01 KarenHacker CRON[4485]: pam_unix(cron:session): session closed for user root
+Mar 20 12:17:01 KarenHacker CRON[4492]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 12:17:01 KarenHacker CRON[4492]: pam_unix(cron:session): session closed for user root
+Mar 20 12:25:01 KarenHacker CRON[4524]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 12:25:01 KarenHacker CRON[4524]: pam_unix(cron:session): session closed for user root
+Mar 20 12:35:01 KarenHacker CRON[4550]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 12:35:01 KarenHacker CRON[4550]: pam_unix(cron:session): session closed for user root
+Mar 20 12:39:01 KarenHacker CRON[4562]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 12:39:01 KarenHacker CRON[4562]: pam_unix(cron:session): session closed for user root
+Mar 20 12:42:38 KarenHacker gdm-password]: gkr-pam: unlocked login keyring
+Mar 20 12:45:01 KarenHacker CRON[4649]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 12:45:01 KarenHacker CRON[4649]: pam_unix(cron:session): session closed for user root
+Mar 20 12:55:01 KarenHacker CRON[4812]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 12:55:01 KarenHacker CRON[4812]: pam_unix(cron:session): session closed for user root
+Mar 20 13:05:01 KarenHacker CRON[4897]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 13:05:01 KarenHacker CRON[4897]: pam_unix(cron:session): session closed for user root
+Mar 20 13:09:01 KarenHacker CRON[4909]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 13:09:01 KarenHacker CRON[4909]: pam_unix(cron:session): session closed for user root
+Mar 20 13:15:01 KarenHacker CRON[4925]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 13:15:01 KarenHacker CRON[4925]: pam_unix(cron:session): session closed for user root
+Mar 20 13:17:01 KarenHacker CRON[4932]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 13:17:01 KarenHacker CRON[4932]: pam_unix(cron:session): session closed for user root
+Mar 20 13:25:01 KarenHacker CRON[4954]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 13:25:01 KarenHacker CRON[4954]: pam_unix(cron:session): session closed for user root
+Mar 20 13:35:01 KarenHacker CRON[4980]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 13:35:01 KarenHacker CRON[4980]: pam_unix(cron:session): session closed for user root
+Mar 20 13:39:01 KarenHacker CRON[4992]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 13:39:01 KarenHacker CRON[4992]: pam_unix(cron:session): session closed for user root
+Mar 20 13:45:01 KarenHacker CRON[5008]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 13:45:01 KarenHacker CRON[5008]: pam_unix(cron:session): session closed for user root
+Mar 20 13:55:01 KarenHacker CRON[5045]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 13:55:01 KarenHacker CRON[5045]: pam_unix(cron:session): session closed for user root
+Mar 20 14:05:01 KarenHacker CRON[5071]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 14:05:01 KarenHacker CRON[5071]: pam_unix(cron:session): session closed for user root
+Mar 20 14:09:01 KarenHacker CRON[5082]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 14:09:01 KarenHacker CRON[5082]: pam_unix(cron:session): session closed for user root
+Mar 20 14:15:01 KarenHacker CRON[5098]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 14:15:01 KarenHacker CRON[5098]: pam_unix(cron:session): session closed for user root
+Mar 20 14:17:01 KarenHacker CRON[5106]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 14:17:01 KarenHacker CRON[5106]: pam_unix(cron:session): session closed for user root
+Mar 20 14:25:01 KarenHacker CRON[5127]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 14:25:01 KarenHacker CRON[5127]: pam_unix(cron:session): session closed for user root
+Mar 20 14:35:01 KarenHacker CRON[5153]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 14:35:01 KarenHacker CRON[5153]: pam_unix(cron:session): session closed for user root
+Mar 20 14:39:01 KarenHacker CRON[5175]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 14:39:01 KarenHacker CRON[5175]: pam_unix(cron:session): session closed for user root
+Mar 20 14:45:01 KarenHacker CRON[5191]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 14:45:01 KarenHacker CRON[5191]: pam_unix(cron:session): session closed for user root
+Mar 20 14:55:01 KarenHacker CRON[5217]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 14:55:01 KarenHacker CRON[5217]: pam_unix(cron:session): session closed for user root
+Mar 20 15:05:01 KarenHacker CRON[5243]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 15:05:01 KarenHacker CRON[5243]: pam_unix(cron:session): session closed for user root
+Mar 20 15:09:01 KarenHacker CRON[5255]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 15:09:01 KarenHacker CRON[5255]: pam_unix(cron:session): session closed for user root
+Mar 20 15:15:01 KarenHacker CRON[5271]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 15:15:01 KarenHacker CRON[5271]: pam_unix(cron:session): session closed for user root
+Mar 20 15:17:01 KarenHacker CRON[5278]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 15:17:01 KarenHacker CRON[5278]: pam_unix(cron:session): session closed for user root
+Mar 20 15:25:01 KarenHacker CRON[5300]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 15:25:01 KarenHacker CRON[5300]: pam_unix(cron:session): session closed for user root
+Mar 20 15:35:01 KarenHacker CRON[5336]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 15:35:01 KarenHacker CRON[5336]: pam_unix(cron:session): session closed for user root
+Mar 20 15:39:01 KarenHacker CRON[5348]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 15:39:01 KarenHacker CRON[5348]: pam_unix(cron:session): session closed for user root
+Mar 20 15:45:01 KarenHacker CRON[5364]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 15:45:01 KarenHacker CRON[5364]: pam_unix(cron:session): session closed for user root
+Mar 20 15:55:01 KarenHacker CRON[5390]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 15:55:01 KarenHacker CRON[5390]: pam_unix(cron:session): session closed for user root
+Mar 20 16:05:01 KarenHacker CRON[5416]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 16:05:01 KarenHacker CRON[5416]: pam_unix(cron:session): session closed for user root
+Mar 20 16:09:01 KarenHacker CRON[5427]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 16:09:01 KarenHacker CRON[5427]: pam_unix(cron:session): session closed for user root
+Mar 20 16:15:01 KarenHacker CRON[5444]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 16:15:01 KarenHacker CRON[5444]: pam_unix(cron:session): session closed for user root
+Mar 20 16:17:01 KarenHacker CRON[5451]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 16:17:01 KarenHacker CRON[5451]: pam_unix(cron:session): session closed for user root
+Mar 20 16:25:01 KarenHacker CRON[5484]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 16:25:01 KarenHacker CRON[5484]: pam_unix(cron:session): session closed for user root
+Mar 20 16:35:01 KarenHacker CRON[5509]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 16:35:01 KarenHacker CRON[5509]: pam_unix(cron:session): session closed for user root
+Mar 20 16:39:01 KarenHacker CRON[5521]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 16:39:01 KarenHacker CRON[5521]: pam_unix(cron:session): session closed for user root
+Mar 20 16:45:01 KarenHacker CRON[5537]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 16:45:01 KarenHacker CRON[5537]: pam_unix(cron:session): session closed for user root
+Mar 20 16:55:01 KarenHacker CRON[5563]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 16:55:01 KarenHacker CRON[5563]: pam_unix(cron:session): session closed for user root
+Mar 20 17:05:01 KarenHacker CRON[5589]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 17:05:01 KarenHacker CRON[5589]: pam_unix(cron:session): session closed for user root
+Mar 20 17:09:01 KarenHacker CRON[5601]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 17:09:01 KarenHacker CRON[5601]: pam_unix(cron:session): session closed for user root
+Mar 20 17:15:01 KarenHacker CRON[5617]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 17:15:01 KarenHacker CRON[5617]: pam_unix(cron:session): session closed for user root
+Mar 20 17:17:01 KarenHacker CRON[5625]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 17:17:01 KarenHacker CRON[5625]: pam_unix(cron:session): session closed for user root
+Mar 20 17:25:01 KarenHacker CRON[5656]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 17:25:01 KarenHacker CRON[5656]: pam_unix(cron:session): session closed for user root
+Mar 20 17:35:01 KarenHacker CRON[5682]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 17:35:01 KarenHacker CRON[5682]: pam_unix(cron:session): session closed for user root
+Mar 20 17:39:01 KarenHacker CRON[5694]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 17:39:01 KarenHacker CRON[5694]: pam_unix(cron:session): session closed for user root
+Mar 20 17:45:01 KarenHacker CRON[5710]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 17:45:01 KarenHacker CRON[5710]: pam_unix(cron:session): session closed for user root
+Mar 20 17:55:01 KarenHacker CRON[5736]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 17:55:01 KarenHacker CRON[5736]: pam_unix(cron:session): session closed for user root
+Mar 20 18:05:01 KarenHacker CRON[5762]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 18:05:01 KarenHacker CRON[5762]: pam_unix(cron:session): session closed for user root
+Mar 20 18:09:01 KarenHacker CRON[5774]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 18:09:01 KarenHacker CRON[5774]: pam_unix(cron:session): session closed for user root
+Mar 20 18:15:01 KarenHacker CRON[5801]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 18:15:01 KarenHacker CRON[5801]: pam_unix(cron:session): session closed for user root
+Mar 20 18:17:01 KarenHacker CRON[5808]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 18:17:01 KarenHacker CRON[5808]: pam_unix(cron:session): session closed for user root
+Mar 20 18:25:01 KarenHacker CRON[5830]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 18:25:01 KarenHacker CRON[5830]: pam_unix(cron:session): session closed for user root
+Mar 20 18:35:01 KarenHacker CRON[5856]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 18:35:01 KarenHacker CRON[5856]: pam_unix(cron:session): session closed for user root
+Mar 20 18:39:01 KarenHacker CRON[5867]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 18:39:01 KarenHacker CRON[5867]: pam_unix(cron:session): session closed for user root
+Mar 20 18:45:01 KarenHacker CRON[5884]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 18:45:01 KarenHacker CRON[5884]: pam_unix(cron:session): session closed for user root
+Mar 20 18:55:01 KarenHacker CRON[5909]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 18:55:01 KarenHacker CRON[5909]: pam_unix(cron:session): session closed for user root
+Mar 20 19:05:01 KarenHacker CRON[5935]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 19:05:01 KarenHacker CRON[5935]: pam_unix(cron:session): session closed for user root
+Mar 20 19:09:01 KarenHacker CRON[5958]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 19:09:01 KarenHacker CRON[5958]: pam_unix(cron:session): session closed for user root
+Mar 20 19:15:01 KarenHacker CRON[5974]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 19:15:01 KarenHacker CRON[5974]: pam_unix(cron:session): session closed for user root
+Mar 20 19:17:01 KarenHacker CRON[5982]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 19:17:01 KarenHacker CRON[5982]: pam_unix(cron:session): session closed for user root
+Mar 20 19:25:01 KarenHacker CRON[6003]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 19:25:01 KarenHacker CRON[6003]: pam_unix(cron:session): session closed for user root
+Mar 20 19:35:01 KarenHacker CRON[6030]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 19:35:01 KarenHacker CRON[6030]: pam_unix(cron:session): session closed for user root
+Mar 20 19:39:01 KarenHacker CRON[6042]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 19:39:01 KarenHacker CRON[6042]: pam_unix(cron:session): session closed for user root
+Mar 20 19:45:01 KarenHacker CRON[6058]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 19:45:01 KarenHacker CRON[6058]: pam_unix(cron:session): session closed for user root
+Mar 20 19:55:01 KarenHacker CRON[6084]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 19:55:01 KarenHacker CRON[6084]: pam_unix(cron:session): session closed for user root
+Mar 20 20:05:01 KarenHacker CRON[6120]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 20:05:01 KarenHacker CRON[6120]: pam_unix(cron:session): session closed for user root
+Mar 20 20:09:01 KarenHacker CRON[6132]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 20:09:01 KarenHacker CRON[6132]: pam_unix(cron:session): session closed for user root
+Mar 20 20:15:01 KarenHacker CRON[6148]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 20:15:01 KarenHacker CRON[6148]: pam_unix(cron:session): session closed for user root
+Mar 20 20:17:01 KarenHacker CRON[6155]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 20:17:01 KarenHacker CRON[6155]: pam_unix(cron:session): session closed for user root
+Mar 20 20:25:01 KarenHacker CRON[6177]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 20:25:01 KarenHacker CRON[6177]: pam_unix(cron:session): session closed for user root
+Mar 20 20:35:01 KarenHacker CRON[6203]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 20:35:01 KarenHacker CRON[6203]: pam_unix(cron:session): session closed for user root
+Mar 20 20:39:01 KarenHacker CRON[6214]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 20:39:01 KarenHacker CRON[6214]: pam_unix(cron:session): session closed for user root
+Mar 20 20:45:01 KarenHacker CRON[6231]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 20:45:01 KarenHacker CRON[6231]: pam_unix(cron:session): session closed for user root
+Mar 20 20:55:01 KarenHacker CRON[6268]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 20:55:01 KarenHacker CRON[6268]: pam_unix(cron:session): session closed for user root
+Mar 20 21:05:01 KarenHacker CRON[6293]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 21:05:01 KarenHacker CRON[6293]: pam_unix(cron:session): session closed for user root
+Mar 20 21:09:01 KarenHacker CRON[6305]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 21:09:01 KarenHacker CRON[6305]: pam_unix(cron:session): session closed for user root
+Mar 20 21:15:01 KarenHacker CRON[6321]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 21:15:01 KarenHacker CRON[6321]: pam_unix(cron:session): session closed for user root
+Mar 20 21:17:01 KarenHacker CRON[6329]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 21:17:01 KarenHacker CRON[6329]: pam_unix(cron:session): session closed for user root
+Mar 20 21:25:01 KarenHacker CRON[6350]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 21:25:01 KarenHacker CRON[6350]: pam_unix(cron:session): session closed for user root
+Mar 20 21:35:01 KarenHacker CRON[6376]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 21:35:01 KarenHacker CRON[6376]: pam_unix(cron:session): session closed for user root
+Mar 20 21:39:01 KarenHacker CRON[6388]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 21:39:01 KarenHacker CRON[6388]: pam_unix(cron:session): session closed for user root
+Mar 20 21:45:01 KarenHacker CRON[6404]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 21:45:01 KarenHacker CRON[6404]: pam_unix(cron:session): session closed for user root
+Mar 20 21:55:01 KarenHacker CRON[6440]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 21:55:01 KarenHacker CRON[6440]: pam_unix(cron:session): session closed for user root
+Mar 20 22:05:01 KarenHacker CRON[6465]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 22:05:01 KarenHacker CRON[6465]: pam_unix(cron:session): session closed for user root
+Mar 20 22:09:01 KarenHacker CRON[6476]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 22:09:01 KarenHacker CRON[6476]: pam_unix(cron:session): session closed for user root
+Mar 20 22:15:01 KarenHacker CRON[6492]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 22:15:01 KarenHacker CRON[6492]: pam_unix(cron:session): session closed for user root
+Mar 20 22:17:01 KarenHacker CRON[6500]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 22:17:01 KarenHacker CRON[6500]: pam_unix(cron:session): session closed for user root
+Mar 20 22:25:01 KarenHacker CRON[6521]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 22:25:01 KarenHacker CRON[6521]: pam_unix(cron:session): session closed for user root
+Mar 20 22:35:01 KarenHacker CRON[6546]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 22:35:01 KarenHacker CRON[6546]: pam_unix(cron:session): session closed for user root
+Mar 20 22:39:01 KarenHacker CRON[6568]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 22:39:01 KarenHacker CRON[6568]: pam_unix(cron:session): session closed for user root
+Mar 20 22:45:01 KarenHacker CRON[6584]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 22:45:01 KarenHacker CRON[6584]: pam_unix(cron:session): session closed for user root
+Mar 20 22:55:01 KarenHacker CRON[6609]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 22:55:01 KarenHacker CRON[6609]: pam_unix(cron:session): session closed for user root
+Mar 20 23:05:01 KarenHacker CRON[6634]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 23:05:01 KarenHacker CRON[6634]: pam_unix(cron:session): session closed for user root
+Mar 20 23:09:01 KarenHacker CRON[6645]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 23:09:01 KarenHacker CRON[6645]: pam_unix(cron:session): session closed for user root
+Mar 20 23:15:01 KarenHacker CRON[6661]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 23:15:01 KarenHacker CRON[6661]: pam_unix(cron:session): session closed for user root
+Mar 20 23:17:01 KarenHacker CRON[6669]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 23:17:01 KarenHacker CRON[6669]: pam_unix(cron:session): session closed for user root
+Mar 20 23:25:01 KarenHacker CRON[6690]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 23:25:01 KarenHacker CRON[6690]: pam_unix(cron:session): session closed for user root
+Mar 20 23:35:01 KarenHacker CRON[6725]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 23:35:01 KarenHacker CRON[6725]: pam_unix(cron:session): session closed for user root
+Mar 20 23:39:01 KarenHacker CRON[6737]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 23:39:01 KarenHacker CRON[6737]: pam_unix(cron:session): session closed for user root
+Mar 20 23:45:01 KarenHacker CRON[6753]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 23:45:01 KarenHacker CRON[6753]: pam_unix(cron:session): session closed for user root
+Mar 20 23:55:01 KarenHacker CRON[6779]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 23:55:01 KarenHacker CRON[6779]: pam_unix(cron:session): session closed for user root
+Mar 20 23:59:01 KarenHacker CRON[6790]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 20 23:59:01 KarenHacker CRON[6790]: pam_unix(cron:session): session closed for user root
+Mar 21 00:05:01 KarenHacker CRON[6807]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 00:05:01 KarenHacker CRON[6807]: pam_unix(cron:session): session closed for user root
+Mar 21 00:09:01 KarenHacker CRON[6818]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 00:09:01 KarenHacker CRON[6818]: pam_unix(cron:session): session closed for user root
+Mar 21 00:15:01 KarenHacker CRON[6834]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 00:15:01 KarenHacker CRON[6834]: pam_unix(cron:session): session closed for user root
+Mar 21 00:17:01 KarenHacker CRON[6842]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 00:17:01 KarenHacker CRON[6842]: pam_unix(cron:session): session closed for user root
+Mar 21 00:25:01 KarenHacker CRON[6874]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 00:25:01 KarenHacker CRON[6874]: pam_unix(cron:session): session closed for user root
+Mar 21 00:35:01 KarenHacker CRON[6899]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 00:35:01 KarenHacker CRON[6899]: pam_unix(cron:session): session closed for user root
+Mar 21 00:39:01 KarenHacker CRON[6911]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 00:39:01 KarenHacker CRON[6911]: pam_unix(cron:session): session closed for user root
+Mar 21 00:45:01 KarenHacker CRON[6926]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 00:45:01 KarenHacker CRON[6926]: pam_unix(cron:session): session closed for user root
+Mar 21 00:55:02 KarenHacker CRON[6952]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 00:55:02 KarenHacker CRON[6952]: pam_unix(cron:session): session closed for user root
+Mar 21 01:05:01 KarenHacker CRON[6978]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 01:05:01 KarenHacker CRON[6978]: pam_unix(cron:session): session closed for user root
+Mar 21 01:09:01 KarenHacker CRON[6989]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 01:09:01 KarenHacker CRON[6989]: pam_unix(cron:session): session closed for user root
+Mar 21 01:15:01 KarenHacker CRON[7006]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 01:15:01 KarenHacker CRON[7006]: pam_unix(cron:session): session closed for user root
+Mar 21 01:17:01 KarenHacker CRON[7013]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 01:17:01 KarenHacker CRON[7013]: pam_unix(cron:session): session closed for user root
+Mar 21 01:25:01 KarenHacker CRON[7046]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 01:25:01 KarenHacker CRON[7046]: pam_unix(cron:session): session closed for user root
+Mar 21 01:35:01 KarenHacker CRON[7071]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 01:35:01 KarenHacker CRON[7071]: pam_unix(cron:session): session closed for user root
+Mar 21 01:39:01 KarenHacker CRON[7083]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 01:39:01 KarenHacker CRON[7083]: pam_unix(cron:session): session closed for user root
+Mar 21 01:45:01 KarenHacker CRON[7099]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 01:45:01 KarenHacker CRON[7099]: pam_unix(cron:session): session closed for user root
+Mar 21 01:55:01 KarenHacker CRON[7125]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 01:55:01 KarenHacker CRON[7125]: pam_unix(cron:session): session closed for user root
+Mar 21 02:05:01 KarenHacker CRON[7150]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 02:05:01 KarenHacker CRON[7150]: pam_unix(cron:session): session closed for user root
+Mar 21 02:09:01 KarenHacker CRON[7162]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 02:09:01 KarenHacker CRON[7162]: pam_unix(cron:session): session closed for user root
+Mar 21 02:15:01 KarenHacker CRON[7189]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 02:15:01 KarenHacker CRON[7189]: pam_unix(cron:session): session closed for user root
+Mar 21 02:17:01 KarenHacker CRON[7196]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 02:17:01 KarenHacker CRON[7196]: pam_unix(cron:session): session closed for user root
+Mar 21 02:25:01 KarenHacker CRON[7217]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 02:25:01 KarenHacker CRON[7217]: pam_unix(cron:session): session closed for user root
+Mar 21 02:35:01 KarenHacker CRON[7243]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 02:35:01 KarenHacker CRON[7243]: pam_unix(cron:session): session closed for user root
+Mar 21 02:39:01 KarenHacker CRON[7255]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 02:39:01 KarenHacker CRON[7255]: pam_unix(cron:session): session closed for user root
+Mar 21 02:45:01 KarenHacker CRON[7271]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 02:45:01 KarenHacker CRON[7271]: pam_unix(cron:session): session closed for user root
+Mar 21 02:55:01 KarenHacker CRON[7296]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 02:55:01 KarenHacker CRON[7296]: pam_unix(cron:session): session closed for user root
+Mar 21 03:05:01 KarenHacker CRON[7333]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 03:05:01 KarenHacker CRON[7333]: pam_unix(cron:session): session closed for user root
+Mar 21 03:09:01 KarenHacker CRON[7345]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 03:09:01 KarenHacker CRON[7345]: pam_unix(cron:session): session closed for user root
+Mar 21 03:15:01 KarenHacker CRON[7361]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 03:15:01 KarenHacker CRON[7361]: pam_unix(cron:session): session closed for user root
+Mar 21 03:17:01 KarenHacker CRON[7368]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 03:17:01 KarenHacker CRON[7368]: pam_unix(cron:session): session closed for user root
+Mar 21 03:25:01 KarenHacker CRON[7389]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 03:25:01 KarenHacker CRON[7389]: pam_unix(cron:session): session closed for user root
+Mar 21 03:35:01 KarenHacker CRON[7415]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 03:35:01 KarenHacker CRON[7415]: pam_unix(cron:session): session closed for user root
+Mar 21 03:39:01 KarenHacker CRON[7426]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 03:39:01 KarenHacker CRON[7426]: pam_unix(cron:session): session closed for user root
+Mar 21 03:45:01 KarenHacker CRON[7442]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 03:45:01 KarenHacker CRON[7442]: pam_unix(cron:session): session closed for user root
+Mar 21 03:55:01 KarenHacker CRON[7468]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 03:55:01 KarenHacker CRON[7468]: pam_unix(cron:session): session closed for user root
+Mar 21 04:05:01 KarenHacker CRON[7504]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 04:05:01 KarenHacker CRON[7504]: pam_unix(cron:session): session closed for user root
+Mar 21 04:09:01 KarenHacker CRON[7516]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 04:09:01 KarenHacker CRON[7516]: pam_unix(cron:session): session closed for user root
+Mar 21 04:15:01 KarenHacker CRON[7532]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 04:15:01 KarenHacker CRON[7532]: pam_unix(cron:session): session closed for user root
+Mar 21 04:17:01 KarenHacker CRON[7539]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 04:17:01 KarenHacker CRON[7539]: pam_unix(cron:session): session closed for user root
+Mar 21 04:25:01 KarenHacker CRON[7560]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 04:25:01 KarenHacker CRON[7560]: pam_unix(cron:session): session closed for user root
+Mar 21 04:35:01 KarenHacker CRON[7586]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 04:35:01 KarenHacker CRON[7586]: pam_unix(cron:session): session closed for user root
+Mar 21 04:39:01 KarenHacker CRON[7597]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 04:39:01 KarenHacker CRON[7597]: pam_unix(cron:session): session closed for user root
+Mar 21 04:45:01 KarenHacker CRON[7613]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 04:45:01 KarenHacker CRON[7613]: pam_unix(cron:session): session closed for user root
+Mar 21 04:55:01 KarenHacker CRON[7650]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 04:55:01 KarenHacker CRON[7650]: pam_unix(cron:session): session closed for user root
+Mar 21 05:05:01 KarenHacker CRON[7676]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 05:05:01 KarenHacker CRON[7676]: pam_unix(cron:session): session closed for user root
+Mar 21 05:09:01 KarenHacker CRON[7688]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 05:09:01 KarenHacker CRON[7688]: pam_unix(cron:session): session closed for user root
+Mar 21 05:15:01 KarenHacker CRON[7704]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 05:15:01 KarenHacker CRON[7704]: pam_unix(cron:session): session closed for user root
+Mar 21 05:17:01 KarenHacker CRON[7711]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 05:17:01 KarenHacker CRON[7711]: pam_unix(cron:session): session closed for user root
+Mar 21 05:25:01 KarenHacker CRON[7733]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 05:25:01 KarenHacker CRON[7733]: pam_unix(cron:session): session closed for user root
+Mar 21 05:35:01 KarenHacker CRON[7759]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 05:35:01 KarenHacker CRON[7759]: pam_unix(cron:session): session closed for user root
+Mar 21 05:39:01 KarenHacker CRON[7770]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 05:39:01 KarenHacker CRON[7770]: pam_unix(cron:session): session closed for user root
+Mar 21 05:45:01 KarenHacker CRON[7797]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 05:45:01 KarenHacker CRON[7797]: pam_unix(cron:session): session closed for user root
+Mar 21 05:55:01 KarenHacker CRON[7823]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 05:55:01 KarenHacker CRON[7823]: pam_unix(cron:session): session closed for user root
+Mar 21 06:05:01 KarenHacker CRON[7848]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 06:05:01 KarenHacker CRON[7848]: pam_unix(cron:session): session closed for user root
+Mar 21 06:09:01 KarenHacker CRON[7860]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 06:09:01 KarenHacker CRON[7860]: pam_unix(cron:session): session closed for user root
+Mar 21 06:15:01 KarenHacker CRON[7876]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 06:15:01 KarenHacker CRON[7876]: pam_unix(cron:session): session closed for user root
+Mar 21 06:17:01 KarenHacker CRON[7884]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 06:17:01 KarenHacker CRON[7884]: pam_unix(cron:session): session closed for user root
+Mar 21 06:25:01 KarenHacker CRON[7911]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 06:25:01 KarenHacker CRON[7912]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 06:25:01 KarenHacker CRON[7911]: pam_unix(cron:session): session closed for user root
+Mar 21 06:25:01 KarenHacker CRON[7912]: pam_unix(cron:session): session closed for user root
+Mar 21 06:35:01 KarenHacker CRON[7939]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 06:35:01 KarenHacker CRON[7939]: pam_unix(cron:session): session closed for user root
+Mar 21 06:39:01 KarenHacker CRON[7951]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 06:39:01 KarenHacker CRON[7951]: pam_unix(cron:session): session closed for user root
+Mar 21 06:45:01 KarenHacker CRON[7978]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 06:45:01 KarenHacker CRON[7978]: pam_unix(cron:session): session closed for user root
+Mar 21 06:55:01 KarenHacker CRON[8003]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 06:55:01 KarenHacker CRON[8003]: pam_unix(cron:session): session closed for user root
+Mar 21 07:02:00 KarenHacker gdm-password]: gkr-pam: unlocked login keyring
+Mar 21 07:05:01 KarenHacker CRON[8052]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 07:05:01 KarenHacker CRON[8052]: pam_unix(cron:session): session closed for user root
+Mar 21 07:09:01 KarenHacker CRON[8063]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 07:09:01 KarenHacker CRON[8063]: pam_unix(cron:session): session closed for user root
+Mar 21 07:15:01 KarenHacker CRON[8079]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 07:15:01 KarenHacker CRON[8079]: pam_unix(cron:session): session closed for user root
+Mar 21 07:17:01 KarenHacker CRON[8087]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 07:17:01 KarenHacker CRON[8087]: pam_unix(cron:session): session closed for user root
+Mar 21 07:25:01 KarenHacker CRON[8108]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 07:25:01 KarenHacker CRON[8108]: pam_unix(cron:session): session closed for user root
+Mar 21 07:30:01 KarenHacker CRON[8122]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 07:30:01 KarenHacker CRON[8122]: pam_unix(cron:session): session closed for user root
+Mar 21 07:35:01 KarenHacker CRON[8136]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 07:35:01 KarenHacker CRON[8136]: pam_unix(cron:session): session closed for user root
+Mar 21 07:39:01 KarenHacker CRON[8158]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 07:39:01 KarenHacker CRON[8158]: pam_unix(cron:session): session closed for user root
+Mar 21 07:45:01 KarenHacker CRON[8173]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 07:45:01 KarenHacker CRON[8173]: pam_unix(cron:session): session closed for user root
+Mar 21 07:55:01 KarenHacker CRON[8199]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 07:55:01 KarenHacker CRON[8199]: pam_unix(cron:session): session closed for user root
+Mar 21 08:05:01 KarenHacker CRON[8225]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 08:05:01 KarenHacker CRON[8225]: pam_unix(cron:session): session closed for user root
+Mar 21 08:09:01 KarenHacker CRON[8236]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 08:09:01 KarenHacker CRON[8236]: pam_unix(cron:session): session closed for user root
+Mar 21 08:15:01 KarenHacker CRON[8252]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 08:15:01 KarenHacker CRON[8252]: pam_unix(cron:session): session closed for user root
+Mar 21 08:17:01 KarenHacker CRON[8260]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 08:17:01 KarenHacker CRON[8260]: pam_unix(cron:session): session closed for user root
+Mar 21 08:25:01 KarenHacker CRON[8292]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 08:25:01 KarenHacker CRON[8292]: pam_unix(cron:session): session closed for user root
+Mar 21 08:35:01 KarenHacker CRON[8317]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 08:35:01 KarenHacker CRON[8317]: pam_unix(cron:session): session closed for user root
+Mar 21 08:37:42 KarenHacker gdm-password]: gkr-pam: unlocked login keyring
+Mar 21 08:39:01 KarenHacker CRON[8349]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 08:39:01 KarenHacker CRON[8349]: pam_unix(cron:session): session closed for user root
+Mar 21 08:45:01 KarenHacker CRON[8373]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 08:45:01 KarenHacker CRON[8373]: pam_unix(cron:session): session closed for user root
+Mar 21 08:46:19 KarenHacker gdm-password]: gkr-pam: unlocked login keyring
+Mar 21 08:52:03 KarenHacker gdm-password]: gkr-pam: unlocked login keyring
+Mar 21 18:53:38 KarenHacker systemd-logind[498]: New seat seat0.
+Mar 21 18:53:39 KarenHacker systemd-logind[498]: Watching system buttons on /dev/input/event0 (AT Translated Set 2 keyboard)
+Mar 21 18:53:39 KarenHacker systemd-logind[498]: Watching system buttons on /dev/input/event5 (Power Button)
+Mar 21 18:53:41 KarenHacker gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session opened for user Debian-gdm by (uid=0)
+Mar 21 18:53:41 KarenHacker systemd-logind[498]: New session c1 of user Debian-gdm.
+Mar 21 18:53:42 KarenHacker systemd: pam_unix(systemd-user:session): session opened for user Debian-gdm by (uid=0)
+Mar 21 18:53:51 KarenHacker polkitd(authority=local): Registered Authentication Agent for unix-session:c1 (system bus name :1.16 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Mar 21 18:53:53 KarenHacker realmd[977]: Loaded settings from: /usr/lib/realmd/realmd-defaults.conf /usr/lib/realmd/realmd-distro.conf
+Mar 21 18:53:53 KarenHacker realmd[977]: holding daemon: startup
+Mar 21 18:53:53 KarenHacker realmd[977]: starting service
+Mar 21 18:53:53 KarenHacker realmd[977]: connected to bus
+Mar 21 18:53:53 KarenHacker realmd[977]: released daemon: startup
+Mar 21 18:53:53 KarenHacker realmd[977]: claimed name on bus: org.freedesktop.realmd
+Mar 21 08:54:31 KarenHacker gdm-password]: pam_unix(gdm-password:session): session opened for user root by (uid=0)
+Mar 21 08:54:31 KarenHacker systemd: pam_unix(systemd-user:session): session opened for user root by (uid=0)
+Mar 21 08:54:31 KarenHacker systemd-logind[498]: New session 2 of user root.
+Mar 21 08:54:34 KarenHacker polkitd(authority=local): Registered Authentication Agent for unix-session:2 (system bus name :1.52 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Mar 21 19:03:51 KarenHacker systemd-logind[451]: New seat seat0.
+Mar 21 19:03:52 KarenHacker systemd-logind[451]: Watching system buttons on /dev/input/event0 (AT Translated Set 2 keyboard)
+Mar 21 19:03:52 KarenHacker systemd-logind[451]: Watching system buttons on /dev/input/event5 (Power Button)
+Mar 21 19:03:54 KarenHacker gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session opened for user Debian-gdm by (uid=0)
+Mar 21 19:03:54 KarenHacker systemd-logind[451]: New session c1 of user Debian-gdm.
+Mar 21 19:03:55 KarenHacker systemd: pam_unix(systemd-user:session): session opened for user Debian-gdm by (uid=0)
+Mar 21 19:04:03 KarenHacker polkitd(authority=local): Registered Authentication Agent for unix-session:c1 (system bus name :1.16 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Mar 21 19:04:06 KarenHacker realmd[974]: Loaded settings from: /usr/lib/realmd/realmd-defaults.conf /usr/lib/realmd/realmd-distro.conf
+Mar 21 19:04:06 KarenHacker realmd[974]: holding daemon: startup
+Mar 21 19:04:06 KarenHacker realmd[974]: starting service
+Mar 21 19:04:06 KarenHacker realmd[974]: connected to bus
+Mar 21 19:04:06 KarenHacker realmd[974]: released daemon: startup
+Mar 21 19:04:06 KarenHacker realmd[974]: claimed name on bus: org.freedesktop.realmd
+Mar 21 09:04:40 KarenHacker gdm-password]: pam_unix(gdm-password:session): session opened for user root by (uid=0)
+Mar 21 09:04:40 KarenHacker systemd: pam_unix(systemd-user:session): session opened for user root by (uid=0)
+Mar 21 09:04:40 KarenHacker systemd-logind[451]: New session 2 of user root.
+Mar 21 09:04:43 KarenHacker polkitd(authority=local): Registered Authentication Agent for unix-session:2 (system bus name :1.52 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Mar 21 09:05:17 KarenHacker CRON[1455]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 09:05:17 KarenHacker CRON[1455]: pam_unix(cron:session): session closed for user root
+Mar 21 09:05:23 KarenHacker realmd[974]: quitting realmd service after timeout
+Mar 21 09:05:23 KarenHacker realmd[974]: stopping service
+Mar 22 02:13:18 KarenHacker systemd-logind[515]: New seat seat0.
+Mar 22 02:13:19 KarenHacker systemd-logind[515]: Watching system buttons on /dev/input/event5 (Power Button)
+Mar 22 02:13:19 KarenHacker systemd-logind[515]: Watching system buttons on /dev/input/event0 (AT Translated Set 2 keyboard)
+Mar 22 02:13:21 KarenHacker gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session opened for user Debian-gdm by (uid=0)
+Mar 22 02:13:21 KarenHacker systemd-logind[515]: New session c1 of user Debian-gdm.
+Mar 22 02:13:21 KarenHacker systemd: pam_unix(systemd-user:session): session opened for user Debian-gdm by (uid=0)
+Mar 22 02:13:30 KarenHacker polkitd(authority=local): Registered Authentication Agent for unix-session:c1 (system bus name :1.16 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Mar 22 02:13:32 KarenHacker realmd[953]: Loaded settings from: /usr/lib/realmd/realmd-defaults.conf /usr/lib/realmd/realmd-distro.conf
+Mar 22 02:13:32 KarenHacker realmd[953]: holding daemon: startup
+Mar 22 02:13:32 KarenHacker realmd[953]: starting service
+Mar 22 02:13:32 KarenHacker realmd[953]: connected to bus
+Mar 22 02:13:32 KarenHacker realmd[953]: released daemon: startup
+Mar 22 02:13:32 KarenHacker realmd[953]: claimed name on bus: org.freedesktop.realmd
+Mar 21 16:14:10 KarenHacker gdm-password]: pam_unix(gdm-password:session): session opened for user root by (uid=0)
+Mar 21 16:14:10 KarenHacker systemd: pam_unix(systemd-user:session): session opened for user root by (uid=0)
+Mar 21 16:14:10 KarenHacker systemd-logind[515]: New session 2 of user root.
+Mar 21 16:14:13 KarenHacker polkitd(authority=local): Registered Authentication Agent for unix-session:2 (system bus name :1.52 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Mar 21 16:14:34 KarenHacker realmd[953]: quitting realmd service after timeout
+Mar 21 16:14:34 KarenHacker realmd[953]: stopping service
+Mar 21 16:15:01 KarenHacker CRON[1464]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 16:15:01 KarenHacker CRON[1464]: pam_unix(cron:session): session closed for user root
+Mar 21 16:17:01 KarenHacker CRON[1506]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 16:17:01 KarenHacker CRON[1506]: pam_unix(cron:session): session closed for user root
+Mar 21 16:25:01 KarenHacker CRON[1704]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 16:25:01 KarenHacker CRON[1704]: pam_unix(cron:session): session closed for user root
+Mar 21 16:33:16 KarenHacker gdm-password]: gkr-pam: unlocked login keyring
+Mar 21 16:35:01 KarenHacker CRON[1756]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 16:35:01 KarenHacker CRON[1756]: pam_unix(cron:session): session closed for user root
+Mar 21 16:39:01 KarenHacker CRON[1759]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 16:39:01 KarenHacker CRON[1759]: pam_unix(cron:session): session closed for user root
+Mar 21 16:45:01 KarenHacker CRON[1836]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 16:45:01 KarenHacker CRON[1836]: pam_unix(cron:session): session closed for user root
+Mar 21 16:55:01 KarenHacker CRON[2246]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 16:55:01 KarenHacker CRON[2246]: pam_unix(cron:session): session closed for user root
+Mar 21 16:59:41 KarenHacker gdm-password]: gkr-pam: unlocked login keyring
+Mar 21 17:05:01 KarenHacker CRON[2604]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 17:05:01 KarenHacker CRON[2604]: pam_unix(cron:session): session closed for user root
+Mar 21 17:09:01 KarenHacker CRON[2704]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 17:09:01 KarenHacker CRON[2704]: pam_unix(cron:session): session closed for user root
+Mar 21 17:15:01 KarenHacker CRON[2910]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 17:15:01 KarenHacker CRON[2910]: pam_unix(cron:session): session closed for user root
+Mar 21 17:17:01 KarenHacker CRON[2913]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 17:17:01 KarenHacker CRON[2913]: pam_unix(cron:session): session closed for user root
+Mar 21 17:25:01 KarenHacker CRON[2950]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 17:25:01 KarenHacker CRON[2950]: pam_unix(cron:session): session closed for user root
+Mar 21 17:35:01 KarenHacker CRON[3049]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 17:35:01 KarenHacker CRON[3049]: pam_unix(cron:session): session closed for user root
+Mar 21 17:39:01 KarenHacker CRON[3065]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 17:39:01 KarenHacker CRON[3065]: pam_unix(cron:session): session closed for user root
+Mar 21 17:45:01 KarenHacker CRON[3076]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 17:45:01 KarenHacker CRON[3076]: pam_unix(cron:session): session closed for user root
+Mar 21 17:55:01 KarenHacker CRON[3080]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 17:55:01 KarenHacker CRON[3080]: pam_unix(cron:session): session closed for user root
+Mar 21 17:57:49 KarenHacker gdm-password]: pam_unix(gdm-password:auth): authentication failure; logname= uid=0 euid=0 tty=/dev/tty2 ruser= rhost=  user=root
+Mar 21 17:57:54 KarenHacker gdm-password]: gkr-pam: unlocked login keyring
+Mar 21 18:05:01 KarenHacker CRON[3258]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 18:05:01 KarenHacker CRON[3258]: pam_unix(cron:session): session closed for user root
+Mar 21 18:09:01 KarenHacker CRON[3305]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 18:09:01 KarenHacker CRON[3305]: pam_unix(cron:session): session closed for user root
+Mar 21 18:12:30 KarenHacker sudo:     root : TTY=pts/0 ; PWD=/root/Documents/myfirsthack ; USER=root ; COMMAND=/usr/sbin/visudo
+Mar 21 18:12:30 KarenHacker sudo: pam_unix(sudo:session): session opened for user root by (uid=0)
+Mar 21 18:12:59 KarenHacker sudo: pam_unix(sudo:session): session closed for user root
+Mar 21 18:13:40 KarenHacker sudo:     root : TTY=pts/0 ; PWD=/root/Documents/myfirsthack ; USER=root ; COMMAND=/usr/bin/apt get moo
+Mar 21 18:13:40 KarenHacker sudo: pam_unix(sudo:session): session opened for user root by (uid=0)
+Mar 21 18:13:40 KarenHacker sudo: pam_unix(sudo:session): session closed for user root
+Mar 21 18:13:45 KarenHacker sudo:     root : TTY=pts/0 ; PWD=/root/Documents/myfirsthack ; USER=root ; COMMAND=/usr/bin/apt install moo
+Mar 21 18:13:45 KarenHacker sudo: pam_unix(sudo:session): session opened for user root by (uid=0)
+Mar 21 18:13:45 KarenHacker sudo: pam_unix(sudo:session): session closed for user root
+Mar 21 18:14:04 KarenHacker sudo:     root : TTY=pts/0 ; PWD=/root/Documents/myfirsthack ; USER=root ; COMMAND=/usr/bin/apt-get install moo
+Mar 21 18:14:04 KarenHacker sudo: pam_unix(sudo:session): session opened for user root by (uid=0)
+Mar 21 18:14:04 KarenHacker sudo: pam_unix(sudo:session): session closed for user root
+Mar 21 18:15:01 KarenHacker CRON[3368]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 18:15:01 KarenHacker CRON[3368]: pam_unix(cron:session): session closed for user root
+Mar 21 18:17:01 KarenHacker CRON[3389]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 18:17:01 KarenHacker CRON[3389]: pam_unix(cron:session): session closed for user root
+Mar 21 18:19:33 KarenHacker systemd-logind[515]: System is rebooting.
+Mar 21 18:19:33 KarenHacker polkitd(authority=local): Unregistered Authentication Agent for unix-session:2 (system bus name :1.52, object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8) (disconnected from bus)
+Mar 21 18:19:33 KarenHacker gdm-password]: pam_unix(gdm-password:session): session closed for user root
+Mar 22 05:33:06 KarenHacker systemd-logind[454]: New seat seat0.
+Mar 22 05:33:07 KarenHacker systemd-logind[454]: Watching system buttons on /dev/input/event5 (Power Button)
+Mar 22 05:33:07 KarenHacker systemd-logind[454]: Watching system buttons on /dev/input/event0 (AT Translated Set 2 keyboard)
+Mar 22 05:33:09 KarenHacker gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session opened for user Debian-gdm by (uid=0)
+Mar 22 05:33:09 KarenHacker systemd-logind[454]: New session c1 of user Debian-gdm.
+Mar 22 05:33:09 KarenHacker systemd: pam_unix(systemd-user:session): session opened for user Debian-gdm by (uid=0)
+Mar 22 05:33:19 KarenHacker polkitd(authority=local): Registered Authentication Agent for unix-session:c1 (system bus name :1.16 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Mar 22 05:33:21 KarenHacker realmd[949]: Loaded settings from: /usr/lib/realmd/realmd-defaults.conf /usr/lib/realmd/realmd-distro.conf
+Mar 22 05:33:21 KarenHacker realmd[949]: holding daemon: startup
+Mar 22 05:33:21 KarenHacker realmd[949]: starting service
+Mar 22 05:33:21 KarenHacker realmd[949]: connected to bus
+Mar 22 05:33:21 KarenHacker realmd[949]: released daemon: startup
+Mar 22 05:33:21 KarenHacker realmd[949]: claimed name on bus: org.freedesktop.realmd
+Mar 22 05:33:30 KarenHacker gdm-password]: pam_unix(gdm-password:session): session opened for user root by (uid=0)
+Mar 22 05:33:30 KarenHacker systemd: pam_unix(systemd-user:session): session opened for user root by (uid=0)
+Mar 22 05:33:30 KarenHacker systemd-logind[454]: New session 2 of user root.
+Mar 22 05:33:33 KarenHacker polkitd(authority=local): Registered Authentication Agent for unix-session:2 (system bus name :1.52 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Mar 21 19:34:24 KarenHacker realmd[949]: quitting realmd service after timeout
+Mar 21 19:34:24 KarenHacker realmd[949]: stopping service
+Mar 21 19:35:01 KarenHacker CRON[1526]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 19:35:01 KarenHacker CRON[1526]: pam_unix(cron:session): session closed for user root
+Mar 21 19:39:01 KarenHacker CRON[1655]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 19:39:01 KarenHacker CRON[1655]: pam_unix(cron:session): session closed for user root
+Mar 21 19:45:01 KarenHacker CRON[1767]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 19:45:01 KarenHacker CRON[1767]: pam_unix(cron:session): session closed for user root
+Mar 21 19:55:01 KarenHacker CRON[1932]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 19:55:01 KarenHacker CRON[1932]: pam_unix(cron:session): session closed for user root
+Mar 21 20:05:01 KarenHacker CRON[1938]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 20:05:01 KarenHacker CRON[1938]: pam_unix(cron:session): session closed for user root
+Mar 21 20:09:01 KarenHacker CRON[1942]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 20:09:01 KarenHacker CRON[1942]: pam_unix(cron:session): session closed for user root
+Mar 21 20:15:01 KarenHacker CRON[1946]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 20:15:01 KarenHacker CRON[1946]: pam_unix(cron:session): session closed for user root
+Mar 21 20:17:01 KarenHacker CRON[1950]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 20:17:01 KarenHacker CRON[1950]: pam_unix(cron:session): session closed for user root
+Mar 21 20:25:01 KarenHacker CRON[1955]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 20:25:01 KarenHacker CRON[1955]: pam_unix(cron:session): session closed for user root
+Mar 21 20:35:01 KarenHacker CRON[1972]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 20:35:01 KarenHacker CRON[1972]: pam_unix(cron:session): session closed for user root
+Mar 21 20:39:01 KarenHacker CRON[1976]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 20:39:01 KarenHacker CRON[1976]: pam_unix(cron:session): session closed for user root
+Mar 21 20:45:01 KarenHacker CRON[1980]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 20:45:01 KarenHacker CRON[1980]: pam_unix(cron:session): session closed for user root
+Mar 21 20:55:01 KarenHacker CRON[1986]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 20:55:01 KarenHacker CRON[1986]: pam_unix(cron:session): session closed for user root
+Mar 21 21:05:01 KarenHacker CRON[1991]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 21:05:01 KarenHacker CRON[1991]: pam_unix(cron:session): session closed for user root
+Mar 21 21:09:01 KarenHacker CRON[1995]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 21:09:01 KarenHacker CRON[1995]: pam_unix(cron:session): session closed for user root
+Mar 21 21:15:01 KarenHacker CRON[1999]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 21:15:01 KarenHacker CRON[1999]: pam_unix(cron:session): session closed for user root
+Mar 21 21:17:01 KarenHacker CRON[2002]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 21:17:01 KarenHacker CRON[2002]: pam_unix(cron:session): session closed for user root
+Mar 21 21:25:01 KarenHacker CRON[2008]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 21:25:01 KarenHacker CRON[2008]: pam_unix(cron:session): session closed for user root
+Mar 21 21:35:01 KarenHacker CRON[2021]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 21:35:01 KarenHacker CRON[2021]: pam_unix(cron:session): session closed for user root
+Mar 21 21:39:01 KarenHacker CRON[2024]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 21:39:01 KarenHacker CRON[2024]: pam_unix(cron:session): session closed for user root
+Mar 21 21:45:01 KarenHacker CRON[2029]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 21:45:01 KarenHacker CRON[2029]: pam_unix(cron:session): session closed for user root
+Mar 21 21:55:01 KarenHacker CRON[2034]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 21:55:01 KarenHacker CRON[2034]: pam_unix(cron:session): session closed for user root
+Mar 21 22:05:01 KarenHacker CRON[2040]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 22:05:01 KarenHacker CRON[2040]: pam_unix(cron:session): session closed for user root
+Mar 21 22:09:01 KarenHacker CRON[2043]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 22:09:01 KarenHacker CRON[2043]: pam_unix(cron:session): session closed for user root
+Mar 21 22:15:01 KarenHacker CRON[2048]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 22:15:01 KarenHacker CRON[2048]: pam_unix(cron:session): session closed for user root
+Mar 21 22:17:01 KarenHacker CRON[2051]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 22:17:01 KarenHacker CRON[2051]: pam_unix(cron:session): session closed for user root
+Mar 21 22:25:01 KarenHacker CRON[2056]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 22:25:01 KarenHacker CRON[2056]: pam_unix(cron:session): session closed for user root
+Mar 21 22:35:01 KarenHacker CRON[2062]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 22:35:01 KarenHacker CRON[2062]: pam_unix(cron:session): session closed for user root
+Mar 21 22:39:01 KarenHacker CRON[2066]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 22:39:01 KarenHacker CRON[2066]: pam_unix(cron:session): session closed for user root
+Mar 21 22:45:01 KarenHacker CRON[2069]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 22:45:01 KarenHacker CRON[2069]: pam_unix(cron:session): session closed for user root
+Mar 21 22:55:01 KarenHacker CRON[2075]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 22:55:01 KarenHacker CRON[2075]: pam_unix(cron:session): session closed for user root
+Mar 21 23:05:01 KarenHacker CRON[2081]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 23:05:01 KarenHacker CRON[2081]: pam_unix(cron:session): session closed for user root
+Mar 21 23:09:01 KarenHacker CRON[2085]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 23:09:01 KarenHacker CRON[2085]: pam_unix(cron:session): session closed for user root
+Mar 21 23:15:01 KarenHacker CRON[2088]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 23:15:01 KarenHacker CRON[2088]: pam_unix(cron:session): session closed for user root
+Mar 21 23:17:01 KarenHacker CRON[2092]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 23:17:01 KarenHacker CRON[2092]: pam_unix(cron:session): session closed for user root
+Mar 21 23:25:01 KarenHacker CRON[2097]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 23:25:01 KarenHacker CRON[2097]: pam_unix(cron:session): session closed for user root
+Mar 21 23:35:01 KarenHacker CRON[2103]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 23:35:01 KarenHacker CRON[2103]: pam_unix(cron:session): session closed for user root
+Mar 21 23:39:01 KarenHacker CRON[2106]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 23:39:01 KarenHacker CRON[2106]: pam_unix(cron:session): session closed for user root
+Mar 21 23:45:01 KarenHacker CRON[2110]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 23:45:01 KarenHacker CRON[2110]: pam_unix(cron:session): session closed for user root
+Mar 21 23:55:01 KarenHacker CRON[2116]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 23:55:01 KarenHacker CRON[2116]: pam_unix(cron:session): session closed for user root
+Mar 21 23:59:01 KarenHacker CRON[2120]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 21 23:59:01 KarenHacker CRON[2120]: pam_unix(cron:session): session closed for user root
+Mar 22 00:05:01 KarenHacker CRON[2125]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 00:05:01 KarenHacker CRON[2125]: pam_unix(cron:session): session closed for user root
+Mar 22 00:09:01 KarenHacker CRON[2128]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 00:09:01 KarenHacker CRON[2128]: pam_unix(cron:session): session closed for user root
+Mar 22 00:15:01 KarenHacker CRON[2132]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 00:15:01 KarenHacker CRON[2132]: pam_unix(cron:session): session closed for user root
+Mar 22 00:17:01 KarenHacker CRON[2136]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 00:17:01 KarenHacker CRON[2136]: pam_unix(cron:session): session closed for user root
+Mar 22 00:25:01 KarenHacker CRON[2141]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 00:25:01 KarenHacker CRON[2141]: pam_unix(cron:session): session closed for user root
+Mar 22 00:35:01 KarenHacker CRON[2147]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 00:35:01 KarenHacker CRON[2147]: pam_unix(cron:session): session closed for user root
+Mar 22 00:39:01 KarenHacker CRON[2151]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 00:39:01 KarenHacker CRON[2151]: pam_unix(cron:session): session closed for user root
+Mar 22 00:45:01 KarenHacker CRON[2155]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 00:45:01 KarenHacker CRON[2155]: pam_unix(cron:session): session closed for user root
+Mar 22 00:55:01 KarenHacker CRON[2161]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 00:55:01 KarenHacker CRON[2161]: pam_unix(cron:session): session closed for user root
+Mar 22 01:05:01 KarenHacker CRON[2166]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 01:05:01 KarenHacker CRON[2166]: pam_unix(cron:session): session closed for user root
+Mar 22 01:09:01 KarenHacker CRON[2170]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 01:09:01 KarenHacker CRON[2170]: pam_unix(cron:session): session closed for user root
+Mar 22 01:15:01 KarenHacker CRON[2174]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 01:15:01 KarenHacker CRON[2174]: pam_unix(cron:session): session closed for user root
+Mar 22 01:17:01 KarenHacker CRON[2178]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 01:17:01 KarenHacker CRON[2178]: pam_unix(cron:session): session closed for user root
+Mar 22 01:25:01 KarenHacker CRON[2183]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 01:25:01 KarenHacker CRON[2183]: pam_unix(cron:session): session closed for user root
+Mar 22 01:35:01 KarenHacker CRON[2189]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 01:35:01 KarenHacker CRON[2189]: pam_unix(cron:session): session closed for user root
+Mar 22 01:39:01 KarenHacker CRON[2192]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 01:39:01 KarenHacker CRON[2192]: pam_unix(cron:session): session closed for user root
+Mar 22 01:45:01 KarenHacker CRON[2196]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 01:45:01 KarenHacker CRON[2196]: pam_unix(cron:session): session closed for user root
+Mar 22 01:55:01 KarenHacker CRON[2202]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 01:55:01 KarenHacker CRON[2202]: pam_unix(cron:session): session closed for user root
+Mar 22 02:05:01 KarenHacker CRON[2208]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 02:05:01 KarenHacker CRON[2208]: pam_unix(cron:session): session closed for user root
+Mar 22 02:09:01 KarenHacker CRON[2212]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 02:09:01 KarenHacker CRON[2212]: pam_unix(cron:session): session closed for user root
+Mar 22 02:15:01 KarenHacker CRON[2216]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 02:15:01 KarenHacker CRON[2216]: pam_unix(cron:session): session closed for user root
+Mar 22 02:17:01 KarenHacker CRON[2219]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 02:17:01 KarenHacker CRON[2219]: pam_unix(cron:session): session closed for user root
+Mar 22 02:25:01 KarenHacker CRON[2224]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 02:25:01 KarenHacker CRON[2224]: pam_unix(cron:session): session closed for user root
+Mar 22 02:35:01 KarenHacker CRON[2230]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 02:35:01 KarenHacker CRON[2230]: pam_unix(cron:session): session closed for user root
+Mar 22 02:39:01 KarenHacker CRON[2234]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 02:39:01 KarenHacker CRON[2234]: pam_unix(cron:session): session closed for user root
+Mar 22 02:45:01 KarenHacker CRON[2237]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 02:45:01 KarenHacker CRON[2237]: pam_unix(cron:session): session closed for user root
+Mar 22 02:55:01 KarenHacker CRON[2243]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 02:55:01 KarenHacker CRON[2243]: pam_unix(cron:session): session closed for user root
+Mar 22 03:05:01 KarenHacker CRON[2249]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 03:05:01 KarenHacker CRON[2249]: pam_unix(cron:session): session closed for user root
+Mar 22 03:09:01 KarenHacker CRON[2252]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 03:09:01 KarenHacker CRON[2252]: pam_unix(cron:session): session closed for user root
+Mar 22 03:15:01 KarenHacker CRON[2256]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 03:15:01 KarenHacker CRON[2256]: pam_unix(cron:session): session closed for user root
+Mar 22 03:17:01 KarenHacker CRON[2260]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 03:17:01 KarenHacker CRON[2260]: pam_unix(cron:session): session closed for user root
+Mar 22 03:25:01 KarenHacker CRON[2265]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 03:25:01 KarenHacker CRON[2265]: pam_unix(cron:session): session closed for user root
+Mar 22 03:35:01 KarenHacker CRON[2271]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 03:35:01 KarenHacker CRON[2271]: pam_unix(cron:session): session closed for user root
+Mar 22 03:39:01 KarenHacker CRON[2275]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 03:39:01 KarenHacker CRON[2275]: pam_unix(cron:session): session closed for user root
+Mar 22 03:45:01 KarenHacker CRON[2279]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 03:45:01 KarenHacker CRON[2279]: pam_unix(cron:session): session closed for user root
+Mar 22 03:55:01 KarenHacker CRON[2285]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 03:55:01 KarenHacker CRON[2285]: pam_unix(cron:session): session closed for user root
+Mar 22 04:05:01 KarenHacker CRON[2291]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 04:05:01 KarenHacker CRON[2291]: pam_unix(cron:session): session closed for user root
+Mar 22 04:09:01 KarenHacker CRON[2294]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 04:09:01 KarenHacker CRON[2294]: pam_unix(cron:session): session closed for user root
+Mar 22 04:15:01 KarenHacker CRON[2298]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 04:15:01 KarenHacker CRON[2298]: pam_unix(cron:session): session closed for user root
+Mar 22 04:17:01 KarenHacker CRON[2301]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 04:17:01 KarenHacker CRON[2301]: pam_unix(cron:session): session closed for user root
+Mar 22 04:25:01 KarenHacker CRON[2307]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 04:25:01 KarenHacker CRON[2307]: pam_unix(cron:session): session closed for user root
+Mar 22 04:35:01 KarenHacker CRON[2312]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 04:35:01 KarenHacker CRON[2312]: pam_unix(cron:session): session closed for user root
+Mar 22 04:39:01 KarenHacker CRON[2316]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 04:39:01 KarenHacker CRON[2316]: pam_unix(cron:session): session closed for user root
+Mar 22 04:45:01 KarenHacker CRON[2320]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 04:45:01 KarenHacker CRON[2320]: pam_unix(cron:session): session closed for user root
+Mar 22 04:55:01 KarenHacker CRON[2325]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 04:55:01 KarenHacker CRON[2325]: pam_unix(cron:session): session closed for user root
+Mar 22 04:59:06 KarenHacker gdm-password]: gkr-pam: unlocked login keyring
+Mar 22 04:59:43 KarenHacker systemd-logind[454]: System is powering down.
+Mar 22 04:59:43 KarenHacker polkitd(authority=local): Unregistered Authentication Agent for unix-session:2 (system bus name :1.52, object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8) (disconnected from bus)
+Mar 22 15:14:14 KarenHacker systemd-logind[459]: New seat seat0.
+Mar 22 15:14:14 KarenHacker systemd-logind[459]: Watching system buttons on /dev/input/event5 (Power Button)
+Mar 22 15:14:14 KarenHacker systemd-logind[459]: Watching system buttons on /dev/input/event0 (AT Translated Set 2 keyboard)
+Mar 22 15:14:14 KarenHacker systemd-logind[459]: Watching system buttons on /dev/input/event0 (AT Translated Set 2 keyboard)
+Mar 22 15:14:14 KarenHacker systemd-logind[459]: Watching system buttons on /dev/input/event5 (Power Button)
+Mar 22 15:14:17 KarenHacker gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session opened for user Debian-gdm by (uid=0)
+Mar 22 15:14:17 KarenHacker systemd-logind[459]: New session c1 of user Debian-gdm.
+Mar 22 15:14:17 KarenHacker systemd: pam_unix(systemd-user:session): session opened for user Debian-gdm by (uid=0)
+Mar 22 15:14:26 KarenHacker polkitd(authority=local): Registered Authentication Agent for unix-session:c1 (system bus name :1.16 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Mar 22 15:14:28 KarenHacker realmd[956]: Loaded settings from: /usr/lib/realmd/realmd-defaults.conf /usr/lib/realmd/realmd-distro.conf
+Mar 22 15:14:28 KarenHacker realmd[956]: holding daemon: startup
+Mar 22 15:14:28 KarenHacker realmd[956]: starting service
+Mar 22 15:14:28 KarenHacker realmd[956]: connected to bus
+Mar 22 15:14:28 KarenHacker realmd[956]: released daemon: startup
+Mar 22 15:14:28 KarenHacker realmd[956]: claimed name on bus: org.freedesktop.realmd
+Mar 22 05:15:05 KarenHacker CRON[969]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar 22 05:15:05 KarenHacker CRON[969]: pam_unix(cron:session): session closed for user root
+Mar 22 05:15:34 KarenHacker realmd[956]: quitting realmd service after timeout
+Mar 22 05:15:34 KarenHacker realmd[956]: stopping service
+Mar 22 05:16:14 KarenHacker gdm-password]: pam_unix(gdm-password:session): session opened for user root by (uid=0)
+Mar 22 05:16:14 KarenHacker systemd: pam_unix(systemd-user:session): session opened for user root by (uid=0)
+Mar 22 05:16:14 KarenHacker systemd-logind[459]: New session 3 of user root.
+Mar 22 05:16:18 KarenHacker polkitd(authority=local): Registered Authentication Agent for unix-session:3 (system bus name :1.52 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Mar 22 05:16:48 KarenHacker systemd-logind[459]: System is rebooting.
+Mar 22 05:16:48 KarenHacker polkitd(authority=local): Unregistered Authentication Agent for unix-session:3 (system bus name :1.52, object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8) (disconnected from bus)
