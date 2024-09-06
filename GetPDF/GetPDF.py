@@ -4501,7 +4501,7 @@ Archive:  dmp
 └─$ 
 '''
 
-'''
+r'''
 1. How many URL path(s) are involved in this incident ? 6
 2. What is the URL which contains the JS code ? http://blog.honeynet.org.my/forensic_challenge/
 3. What is the URL hidden in the JS code ? http://blog.honeynet.org.my/forensic_challenge/getpdf.php
@@ -4510,5 +4510,7 @@ Archive:  dmp
 6. How many filtering schemes are used for the object streams ? 4
 7. What is the number of the 'object stream' that might contain malicious JS code ? 5
 8. Analyzing the PDF file. What 'object-streams' contain the JS code responsible for executing the shellcodes? The JS code is divided into two streams. Format: two numbers separated with ','. Put the numbers in ascending order. 7,9
-9. The JS code responsible for executing the exploit contains shellcodes that drop malicious executable files. What is the full path of malicious executable files after being dropped by the malware on the victim machine ? 
+9. The JS code responsible for executing the exploit contains shellcodes that drop malicious executable files. What is the full path of malicious executable files after being dropped by the malware on the victim machine ? c:\WINDOWS\system32\a.exe
+10. The PDF file contains another exploit related to CVE-2010-0188. What is the URL of the malicious executable that the shellcode associated with this exploit drop ? http://blog.honeynet.org.my/forensic_challenge/the_real_malware.exe
+11. How many CVEs are included in the PDF file ? 5
 '''
