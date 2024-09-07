@@ -1,0 +1,212 @@
+# Red Stealer
+
+https://www.virustotal.com/gui/file/248fcc901aff4e4b4c48c91e4d78a939bf681c9a1bc24addc3551b32768f907b
+    - Popular threat label: trojan.crifi/stealer
+    - Threat categories: trojan
+    - Family labels: crifi, stealer, niktol
+    - 248fcc901aff4e4b4c48c91e4d78a939bf681c9a1bc24addc3551b32768f907b WEXTRACT.EXE .MUI
+    - Collection (TA0009)
+        - Data from Local System T1005 (Process #14) applaunch.exe searches for sensitive data of web browser "Comodo IceDragon" by file.
+        - Input Capture T1056 Creates a DirectInput object (often for capturing keystrokes)
+        - Automated Collection T1119 (Process #14) applaunch.exe searches for sensitive data of web browser "Comodo IceDragon" by file.
+    - DNS Resolutions: When executing the file being studied, it performed the following domain name resolutions.
+        - business.bing.com
+        - bzib.nelreports.net
+        - connect.facebook.net
+        - edge-consumer-static.azureedge.net
+        - edge-mobile-static.azureedge.net
+        - facebook.com
+        - fbcdn.net
+        - fbsbx.com
+        - static.xx.fbcdn.net
+        - www.facebook.com
+        - xpaywalletcdn.azureedge.net
+        - res.public.onecdn.static.microsoft
+        - www.microsoft.com
+    - IP Traffic
+        - TCP 77.91.124.55:19071
+        - TCP 31.13.67.35:443 (www.facebook.com)
+        - TCP 13.107.6.158:443 (business.bing.com)
+        - TCP 23.48.246.145:443 (bzib.nelreports.net)
+        - TCP 31.13.88.13:443 (static.xx.fbcdn.net)
+        - TCP 31.13.88.35:443 (fbsbx.com)
+        - TCP 13.107.253.41:443 (edge-consumer-static.azureedge.net)
+        - UDP 31.13.88.13:443 (static.xx.fbcdn.net)
+        - UDP 31.13.67.35:443 (www.facebook.com)
+        - UDP 31.13.88.35:443 (fbsbx.com)
+        - UDP 157.240.14.35:443 (www.facebook.com)
+        - UDP a83f:8110:6a00:0:6403:200:6a00:0:53
+        - UDP 192.168.0.67:137
+        - TCP 23.216.147.78:80
+        - TCP 20.99.186.246:443
+        - TCP 184.25.191.235:443
+        - TCP 20.99.133.109:443
+        - TCP 23.216.81.152:80 (www.microsoft.com)
+        - TCP 20.99.185.48:443
+        - UDP 192.168.0.16:137
+        - TCP 23.209.116.11:80
+        - UDP a83f:8110:1818:18ff:1818:18ff:1818:18ff:53
+        - UDP 192.168.0.98:137
+        - TCP 23.216.147.71:80
+        - TCP 23.216.147.76:443
+        - UDP 192.168.0.57:137
+        - TCP 23.216.147.42:80
+        - UDP 192.168.0.41:137
+        - TCP 23.192.210.9:443 (res.public.onecdn.static.microsoft)
+        - UDP 192.168.0.28:137
+        - UDP 192.168.0.10:137
+        - UDP 192.168.0.58:137
+        - TCP 23.216.147.67:80
+        - TCP 23.44.253.134:443
+        - UDP a83f:8110:0:0:8702:0:0:0:53
+        - UDP 192.168.0.90:137
+        - UDP 192.168.0.22:137
+        - TCP 23.6.103.183:443
+        - TCP 23.55.168.81:80
+        - UDP 192.168.0.101:137
+        - UDP 192.168.0.62:137
+        - UDP 192.168.0.21:137
+        - TCP 23.216.147.61:80
+        - TCP 23.198.171.50:443
+        - TCP 23.215.176.113:80
+        - TCP 23.213.37.172:80 (www.microsoft.com)
+        - UDP 192.168.0.61:137
+        - TCP 23.55.168.42:80
+        - UDP 192.168.0.12:137
+        - TCP 23.216.147.75:80
+        - TCP 131.253.33.203:80
+        - UDP a83f:8110:ffff:ffff:0:0:0:0:53
+        - UDP 192.168.0.1:137
+        - UDP 192.168.0.23:137
+        - UDP a83f:8110:0:0:1b00:100:2800:0:53
+        - UDP 192.168.0.53:137
+        - UDP a83f:8110:2:7ff:2:7ff:2:7ff:53
+        - UDP 192.168.0.71:137
+        - UDP 192.168.0.4:137
+        - TCP 23.216.147.74:80
+        - UDP a83f:8110:6f00:7300:6900:7400:6900:6f00:53
+        - UDP 192.168.0.2:137
+        - TCP 23.34.172.41:80
+        - TCP 104.71.214.69:80 (www.microsoft.com)
+        - UDP 192.168.0.38:137
+        - UDP a83f:8110:5400:7900:7000:6500:3d00:2200:53
+        - UDP a83f:8110:7300:6b00:7600:6f00:6c00:7500:53
+        - TCP 23.215.176.121:80
+        - TCP 23.222.169.245:443
+        - UDP 192.168.0.64:137
+        - UDP a83f:8110:4000:7b00:4d00:6900:6300:7200:53
+        - UDP 192.168.0.65:137
+        - TCP 151.101.22.172:80
+        - TCP 23.52.215.158:443
+        - UDP 192.168.0.37:137
+        - UDP 192.168.0.9:137
+        - TCP 52.185.73.156:443
+        - UDP 192.168.0.47:137
+        - TCP 23.216.147.68:80
+        - UDP 192.168.0.54:137
+        - UDP 192.168.0.33:137
+        - UDP 192.168.0.73:137
+        - UDP 192.168.0.34:137
+        - TCP 52.154.209.174:443
+        - UDP 192.168.0.92:137
+        - UDP 192.168.0.72:137
+        - UDP 192.168.0.39:137
+        - TCP 23.34.172.65:80
+        - UDP 192.168.0.160:137
+        - TCP 23.59.198.43:443
+        - UDP 192.168.0.32:137
+        - TCP 152.195.19.97:443 (res.public.onecdn.static.microsoft)
+        - TCP 77.91.68.29:80
+    - Modules loaded
+        - Runtime modules
+            - APPHELP.DLL
+            - %SAMPLEPATH%\WEXTRACT.EXE .exe
+            - %USERPROFILE%\AppData\Local\Temp\IXP000.TMP\Yt8ge85.exe
+            - %USERPROFILE%\AppData\Local\Temp\IXP001.TMP\GY4IC43.exe
+            - %USERPROFILE%\AppData\Local\Temp\IXP002.TMP\hE8Zq97.exe
+            - %USERPROFILE%\AppData\Local\Temp\IXP003.TMP\1Zn59od7.exe
+            - 1zn59od7.exe
+            - advapi32
+            - advapi32.dll
+            - advpack.dll
+            - api-ms-win-core-datetime-l1-1-1
+            - api-ms-win-core-fibers-l1-1-0
+            - api-ms-win-core-fibers-l1-1-1
+            - api-ms-win-core-localization-l1-2-1
+            - api-ms-win-core-localization-obsolete-l1-2-0
+            - api-ms-win-core-localregistry-l1-1-0.dll
+            - api-ms-win-core-string-l1-1-0
+            - api-ms-win-core-synch-l1-2-0
+            - api-ms-win-security-lsalookup-l1-1-0.dll
+            - cfgmgr32.dll
+            - clr.dll
+            - clrjit.dll
+            - combase.dll
+            - cryptbase.dll
+            - cryptsp.dll
+            - drupdate.dll
+            - feclient.dll
+            - gdi32.dll
+            - imm32.dll
+            - kernel32
+            - kernel32.dll
+            - mscoree.dll
+            - mscoreei.dll
+            - mscorlib.ni.dll
+            - nlssorting.dll
+            - ntdll
+            - ntdll.dll
+            - ole32.dll
+            - oleaut32.dll
+            - psapi.dll
+            - sensapi.dll
+            - shlwapi.dll
+            - sqmapi.dll
+            - srclient.dll
+            - sspicli.dll
+            - sxsstore.dll
+            - system.drawing.ni.dll
+            - system.ni.dll
+            - system.windows.forms.ni.dll
+            - uxtheme.dll
+            - version.dll
+            - wcp.dll
+            - winhttp.dll
+            - wrpint.dll
+https://www.google.com/search?q=%22Varp0s%22+%22248fcc901aff4e4b4c48c91e4d78a939bf681c9a1bc24addc3551b32768f907b%22&sca_esv=9533a4b00f6b0fff&source=hp&ei=sb3cZqvuAqaL7M8P4MGrkAI&iflsig=AL9hbdgAAAAAZtzLwTrBPgchFybdK5jPbQLQ1wACZIGp&ved=0ahUKEwjritvr27GIAxWmBfsDHeDgCiIQ4dUDCBA&uact=5&oq=%22Varp0s%22+%22248fcc901aff4e4b4c48c91e4d78a939bf681c9a1bc24addc3551b32768f907b%22&gs_lp=Egdnd3Mtd2l6IksiVmFycDBzIiAiMjQ4ZmNjOTAxYWZmNGU0YjRjNDhjOTFlNGQ3OGE5MzliZjY4MWM5YTFiYzI0YWRkYzM1NTFiMzI3NjhmOTA3YiJIAFAAWABwAHgAkAEAmAEAoAEAqgEAuAEDyAEA-AEC-AEBmAIAoAIAmAMAkgcAoAcA&sclient=gws-wiz
+    - MalwareBazaar https://bazaar.abuse.ch › sample
+        - 10 oct. 2023 — Information on Backdoor.TeamViewer malware sample (SHA256 248fcc901aff4e4b4c48c91e4d78a939bf681c9a1bc24addc3551b32768f907b) ... Varp0s. Rule
+        - https://bazaar.abuse.ch/sample/248fcc901aff4e4b4c48c91e4d78a939bf681c9a1bc24addc3551b32768f907b/
+https://bazaar.abuse.ch/sample/248fcc901aff4e4b4c48c91e4d78a939bf681c9a1bc24addc3551b32768f907b/#yara
+    - Rule name:    detect_Redline_Stealer, Author: Varp0s
+        - https://bazaar.abuse.ch/browse/yara/detect_Redline_Stealer/
+https://duckduckgo.com/?q=%2277.91.124.55%22&ia=web
+    - https://threatfox.abuse.ch › ioc › 1167880
+        - ThreatFox | 77.91.124.55:19071 - abuse.ch
+        - RedLine Stealer IOC: 77.91.124.55:19071 (ip:port) Note. False positives reports are handled by the Spamhaus Project.In case you provide your email address, someone from the Spamhaus Project may reach out to you to give you feedback on your false positive report.
+https://threatfox.abuse.ch/ioc/1167880/
+    - IOC ID:   1167880
+    - IOC:     77.91.124.55:19071
+    - IOC Type :  ip:port
+    - Threat Type :   botnet_cc
+    - Malware:     RedLine Stealer
+    - Malware alias:  RECORDSTEALER
+    - Confidence Level :   Confidence level is high (100%)
+    - ASN:    AS701 UUNET
+    - Country:    - US
+    - First seen: 2023-09-27 01:05:23 UTC
+    - Last seen:  2023-10-03 15:07:51 UTC
+    - UUID:   efbc3ad6-5cd1-11ee-ab4a-42010aa4000a
+    - Reporter     abuse_ch
+    - Reward   10 credits from edwardcode
+    - Tags:   RedLineStealer
+
+1. Categorizing malware allows for a quicker and easier understanding of the malware, aiding in understanding its distinct behaviors and attack vectors. What's the identified malware's category ? trojan
+2. Clear identification of the malware file name facilitates better communication among the SOC team. What's the file name associated with this malware ? WEXTRACT
+3. Knowing the exact time the malware was first seen can help prioritize actions. If the malware is newly detected, it may warrant more urgent containment and eradication efforts compared to older, well-known threats. Can you provide the UTC timestamp of first submission of this malware on VirusTotal ? 2023-10-06 04:41:50 UTC
+4. Understanding the techniques used by malware helps in strategic security planning. What is the MITRE ATT&CK technique ID for the malware's data collection from the system before exfiltration ? T1005
+5. Following execution, what domain name resolution is performed by the malware ? facebook.com
+6. Once the malicious IP addresses are identified, network security devices such as firewalls can be configured to block traffic to and from these addresses. Can you provide the IP address and destination port the malware communicates with ? 
+7. YARA rules are designed to identify specific malware patterns and behaviors. What's the name of the YARA rule created by "Varp0s" that detects the identified malware ? detect_Redline_Stealer
+8. Understanding which malware families are targeting the organization helps in strategic security planning for the future and prioritizing resources based on the threat. Can you provide the different malware alias associated with the malicious IP address ? RECORDSTEALER
+9. By identifying the malware's imported DLLs, we can configure security tools to monitor for the loading or unusual usage of these specific DLLs. Can you provide the DLL utilized by the malware for privilege escalation ? advapi32.dll
